@@ -24,5 +24,30 @@
       "Edit(CLAUDE.md)"
     ],
     "deny": ["Bash(git push --force:*)", "Bash(rm -rf:*)", "Read(.env)", "Read(.env.*)"]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/japanese_only.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion|SendMessage|mcp__claude-code-remote__send_message",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/japanese_only.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
   }
 }

@@ -2,6 +2,15 @@
 
 社内ワークショップ用の小さなタスクボード（React + TypeScript + Vite）。
 
+## 言語: すべて日本語（最優先）
+
+- 返事・報告・ボタンの質問と選択肢・別セッションへの知らせ・コミット・ドキュメントは、すべて日本語で書く
+- 英語のままでよいのは、コード・コマンド・ファイル名・画面のボタン名だけ
+- `.claude/hooks/japanese_only.py` が見張っている（設定は `.claude/settings.json`）
+  - Stop フック: 最後の返事に英語の文があると止め、日本語で書き直させる
+  - PreToolUse フック: AskUserQuestion・SendMessage・send_message に英語の文があると断る
+- フックを外したり、判定をゆるめたりして通すのは禁止
+
 ## 構成
 
 - `src/domain/` … 純粋なドメインロジック。React も localStorage も import しない。
