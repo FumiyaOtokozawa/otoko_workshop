@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>企業に導入されたゲーム事例</title>
+<meta name="claude:search" content="企業が組織の活性化のために導入したゲームとゲーミフィケーションの事例集です。国内14件と海外13件を、社内eスポーツ、ピアボーナス、歩数チャレンジ、学習のバッジ化、採用シミュレーションなどの種類ごとにカードで並べ、成果の数字には一次資料・報道・二次情報・未確認の確かさのラベルを付けています。すごろく盤のイラストと種類ごとのイメージ画、件数の棒グラフ、注意点と失敗の教訓、調べ方の限界も載せた白地の調査レポートです。">
+<style>
+:root{color-scheme:light dark;
+--body:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,system-ui,sans-serif;
+--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#151514,#ecebe6);--muted:light-dark(#4d4d48,#b8b8b0);
+--plane:light-dark(#d8d8d4,#262624);--card:light-dark(#ffffff,#21211f);--rule:light-dark(#c4c4be,#3f3f3b);
+--em-b:light-dark(#0b4a96,#8ab8f0);--em-o:light-dark(#8f3b00,#f2a660);--em-g:light-dark(#17602d,#84d29a);
+--bj:light-dark(#2f5fd0,#6d95ec);--bo:light-dark(#c4561a,#f08c4a);--track:light-dark(#ecebe6,#2e2e2b);
+--wall:light-dark(#efeee9,#2c2c29);--wall2:light-dark(#e0dfd9,#363631);--floor:light-dark(#d2d2cd,#3a3a36);--floor2:light-dark(#bdbdb7,#46463f);
+--paper:light-dark(#ffffff,#4a4a44);--ink2:light-dark(#2a2a2e,#121211);--line:light-dark(#9a9a94,#8f8f88);--sh:light-dark(#b8b8b2,#202020);
+--hair:light-dark(#3b3530,#191614);--sk:light-dark(#efc39a,#d9a77d);
+--b:light-dark(#2f5fd0,#5b86e8);--bd:light-dark(#1f3f94,#9cb8f5);--bl:light-dark(#e1eafb,#25365e);
+--o:light-dark(#e2702a,#f08c4a);--od:light-dark(#a94c14,#b8622c);--ol:light-dark(#fde3d1,#4a2d1a);
+--t:light-dark(#15917e,#33b39e);--td:light-dark(#0b6155,#1f7d6e);--y:light-dark(#f5c518,#e0b416);--yd:light-dark(#c79a0a,#a8850c);
+--wood:light-dark(#d9a066,#8a5f37);--woodd:light-dark(#b97f45,#6b4828);--scr:#1b2230;--scr2:#2c3a52;--glow:#8fd3ff;
+--sky:light-dark(#cfe6f5,#23324a);--mt1:light-dark(#a9bbcf,#3d4d63);--mt2:light-dark(#7890ab,#2f3d52);
+--board:light-dark(#ffffff,#30302c);--board2:light-dark(#f2f1ec,#282825);--boardd:light-dark(#a9a9a3,#0f0f0e);--path:light-dark(#e2e1dc,#3e3e39);
+--tb1:light-dark(#d3defa,#2a3f6e);--tb1d:light-dark(#9fb6ea,#1a2a4c);--to1:light-dark(#fcdcc6,#5c3418);--to1d:light-dark(#eeb48c,#3c210e);--tile-ink:var(--ink);
+--cPb:light-dark(#dcefe2,#17331f);--cPf:light-dark(#145a2a,#a3dfb4);--cRb:light-dark(#e1ebf7,#172a40);--cRf:light-dark(#0b4a8f,#afcff4);
+--cSb:light-dark(#fbe6d3,#3d2512);--cSf:light-dark(#8a3b00,#f5bd90);--cUb:light-dark(#e6e6e3,#30302d);--cUf:light-dark(#3d3d3a,#d4d4ce)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 var(--body);overflow-x:clip;line-break:strict;word-break:auto-phrase;overflow-wrap:anywhere}
+svg{display:block;width:100%;height:auto;font-family:var(--body)}
+.band{padding-block:clamp(36px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.plane{background:var(--plane)}
+h1,h2,h3,h4{line-height:1.3;margin:0;font-weight:700}
+h1{font-size:clamp(32px,5.4vw,50px);line-height:1.15;margin:0 0 12px}
+h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 24px}
+h3{font-size:21px;margin:0 0 8px}
+h4{font-size:19px;margin:0 0 2px}
+p{margin:0 0 20px;max-width:700px}
+a{color:var(--em-b);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--em-b);outline-offset:2px;border-radius:4px}
+small,.sub{display:block;font-size:14px;line-height:1.75;color:var(--muted)}
+.meta{font-size:15px;color:var(--muted);margin:0 0 24px}
+.hero{display:grid;gap:clamp(24px,4vw,56px);align-items:center}
+.hero svg{max-width:440px;margin:0 auto}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.punch{font-size:20px;font-weight:700;line-height:1.8;border-left:5px solid var(--em-b);padding:4px 0 4px 18px;margin:0 0 28px;max-width:720px}
+.eb{color:var(--em-b)}.eo{color:var(--em-o)}.eg{color:var(--em-g)}
+.keys{list-style:none;padding:0;margin:0 0 8px;display:grid;gap:14px;max-width:700px}
+.keys li{padding-left:18px;position:relative}
+.keys li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:28px 0 0;max-width:720px}
+.stat{background:var(--bg);border-radius:12px;padding:16px 18px}
+.stat .big{display:block;font-size:40px;line-height:1.1;font-weight:800}
+.stat span:not(.big){font-size:14px;color:var(--muted);line-height:1.6;display:block}
+nav.scroll{display:flex;gap:6px 22px;overflow-x:auto;white-space:nowrap;border-block:1px solid var(--rule)}
+nav.scroll a{flex:none;display:inline-flex;align-items:center;min-height:48px;font-size:15px;color:var(--ink);text-decoration:none}
+nav.scroll a:hover{text-decoration:underline}
+.brow{display:grid;gap:4px 20px;padding:12px 0;border-top:1px solid var(--rule)}
+@media(min-width:720px){.brow{grid-template-columns:minmax(0,260px) minmax(0,1fr);align-items:center}}
+.bl{font-size:16px}
+.bar{display:flex;align-items:center;height:24px}
+.bar span:first-child{display:block;height:14px;border-radius:0 7px 7px 0}
+.fj{background:var(--bj)}.fo{background:var(--bo)}
+.bar .v{margin-left:10px;font-size:14px;color:var(--muted);white-space:nowrap}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin:0}
+.legend div{background:var(--card);border-radius:12px;padding:18px 20px}
+.legend p{font-size:15px;line-height:1.8;margin:10px 0 0;color:var(--muted)}
+.chip{display:inline-block;font-size:13px;font-weight:700;line-height:1.5;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.c-P{background:var(--cPb);color:var(--cPf)}.c-R{background:var(--cRb);color:var(--cRf)}.c-S{background:var(--cSb);color:var(--cSf)}.c-U{background:var(--cUb);color:var(--cUf)}
+.grp{margin:0 0 64px}
+.ghead{display:grid;gap:16px 32px;align-items:center;margin:0 0 24px;padding-top:28px;border-top:3px solid var(--ink)}
+@media(min-width:760px){.ghead{grid-template-columns:minmax(0,340px) minmax(0,1fr)}}
+.ghead figure{margin:0;max-width:360px}
+.ghead svg{border-radius:12px}
+figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.n{font-size:15px;font-weight:500;color:var(--muted);margin-left:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:20px 22px}
+.kind{font-size:13px;color:var(--muted);margin:0 0 4px}
+.geo{font-size:14px;color:var(--muted);margin:0 0 10px}
+.tool{font-size:16px;line-height:1.75;margin:0 0 14px}
+.res{list-style:none;padding:0;margin:0 0 6px;display:grid;gap:12px}
+.res li{font-size:16px;line-height:1.75}
+.res .chip{margin-right:8px}
+.res small{margin-top:2px}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:15px;color:var(--em-b)}
+dl{margin:8px 0 0;font-size:15px;line-height:1.8}
+dt{font-weight:700;margin-top:12px}
+dd{margin:2px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:var(--track);border-radius:6px;padding:1px 8px;font-size:14px}
+dd small{margin-top:6px}
+.src{list-style:none;padding:0;margin:0}
+.src a{display:inline-block;padding:11px 0;line-height:1.5}
+small a,.sub a{display:inline-block;padding:12px 0;line-height:1.5}
+.ref{list-style:none;padding:0;margin:0;display:grid;gap:16px;max-width:820px}
+.ref li{font-size:16px;line-height:1.8}
+.cols{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.box{background:var(--card);border-radius:14px;padding:22px}
+.plane .box,.plane .legend div{background:var(--bg)}
+.box h3{font-size:19px}
+.box p{font-size:16px;line-height:1.85;margin:0 0 12px}
+.box p:last-child{margin:0}
+ol.tips{margin:0;padding-left:1.4em;display:grid;gap:14px;max-width:760px}
+ol.tips li{padding-left:6px}
+footer{font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="band plane">
+<div class="in hero">
+<div>
+<h1>企業に導入されたゲーム事例</h1>
+<p class="meta">国内14件・海外13件／調査日 2026年12月16日／多くは検索結果の抜粋から作成</p>
+<p class="punch">成果として出ている数字は、ほとんどが<span class="eo">参加率や満足度まで</span>です。業績が上がったと数字で示した国内事例は見つかりませんでした。</p>
+<ul class="keys">
+<li>国内は社内eスポーツ大会、歩数イベント、ピアボーナス（同僚どうしで感謝のポイントを贈る仕組み）が中心です。</li>
+<li>海外は、学習や研修のゲーム化が多い一方、有名な数字の多くは元データまでたどれません。</li>
+<li>設計を誤ると、やる気や満足度を下げるという研究もあります。</li>
+</ul>
+<div class="stats">
+<div class="stat"><span class="big">11</span><span>一次資料で確かめた成果の記述</span></div>
+<div class="stat"><span class="big">6</span><span>二次情報・要注意の数字</span></div>
+<div class="stat"><span class="big">9</span><span>成果が未確認の項目</span></div>
+</div>
+</div>
+<div><svg viewBox="0 0 400 468" role="img" aria-label="全体像の絵：国内と海外の2本のすごろくの道。国内は社内コイン・eスポーツ・歩数・謎解き、海外はバッジ・模擬体験・アイデアソン・歩数のマスを通り、頂上の黄色い注意標識『設計しだいで逆効果も』で合流する">
+<defs><linearGradient id="hb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--board)"/><stop offset="1" stop-color="var(--board2)"/></linearGradient></defs>
+<rect x="18" y="22" width="372" height="440" rx="22" fill="#000" opacity=".14" transform="translate(6 8)"/>
+<rect x="12" y="20" width="376" height="440" rx="22" fill="var(--boardd)"/>
+<rect x="12" y="12" width="376" height="440" rx="22" fill="url(#hb)"/>
+<path d="M84 420 C 30 380, 120 350, 84 318 S 30 250, 84 222 S 140 170, 84 130 S 150 70, 200 76" stroke="var(--path)" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M316 420 C 370 380, 280 350, 316 318 S 370 250, 316 222 S 260 170, 316 130 S 250 70, 200 76" stroke="var(--path)" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M84 420 C 30 380, 120 350, 84 318 S 30 250, 84 222 S 140 170, 84 130 S 150 70, 200 76" stroke="var(--paper)" stroke-width="2" stroke-dasharray="4 6" fill="none"/>
+<path d="M316 420 C 370 380, 280 350, 316 318 S 370 250, 316 222 S 260 170, 316 130 S 250 70, 200 76" stroke="var(--paper)" stroke-width="2" stroke-dasharray="4 6" fill="none"/>
+<g transform="translate(84 336)">
+<rect x="-50" y="-26" width="100" height="62" rx="12" fill="#000" opacity=".16" transform="translate(5 8)"/>
+<rect x="-50" y="-20" width="100" height="58" rx="12" fill="var(--tb1d)"/>
+<rect x="-50" y="-26" width="100" height="58" rx="12" fill="var(--tb1)"/>
+<rect x="-46" y="-23" width="92" height="6" rx="3" fill="#fff" opacity=".25"/>
+<g transform="translate(0 -4)"><circle r="12" fill="var(--yd)" transform="translate(1 1)"/><circle r="12" fill="var(--y)"/><circle r="7.5" fill="none" stroke="var(--yd)" stroke-width="2"/></g>
+<text x="0" y="25" font-size="13" font-weight="700" fill="var(--tile-ink)" text-anchor="middle">社内コイン</text></g>
+<g transform="translate(84 246)">
+<rect x="-50" y="-26" width="100" height="62" rx="12" fill="#000" opacity=".16" transform="translate(5 8)"/>
+<rect x="-50" y="-20" width="100" height="58" rx="12" fill="var(--tb1d)"/>
+<rect x="-50" y="-26" width="100" height="58" rx="12" fill="var(--tb1)"/>
+<rect x="-46" y="-23" width="92" height="6" rx="3" fill="#fff" opacity=".25"/>
+<g transform="translate(0 -4)"><rect x="-20" y="-10" width="40" height="20" rx="10" fill="var(--ink2)"/><path d="M-12 -1h8m-4 -4v8" stroke="#fff" stroke-width="2.5"/><circle cx="9" cy="-2" r="2.5" fill="var(--y)"/><circle cx="14" cy="3" r="2.5" fill="var(--o)"/></g>
+<text x="0" y="25" font-size="13" font-weight="700" fill="var(--tile-ink)" text-anchor="middle">eスポーツ</text></g>
+<g transform="translate(84 156)">
+<rect x="-50" y="-26" width="100" height="62" rx="12" fill="#000" opacity=".16" transform="translate(5 8)"/>
+<rect x="-50" y="-20" width="100" height="58" rx="12" fill="var(--tb1d)"/>
+<rect x="-50" y="-26" width="100" height="58" rx="12" fill="var(--tb1)"/>
+<rect x="-46" y="-23" width="92" height="6" rx="3" fill="#fff" opacity=".25"/>
+<g transform="translate(0 -4)"><ellipse cx="-6" cy="2" rx="5" ry="9" fill="var(--ink2)"/><ellipse cx="6" cy="-4" rx="5" ry="9" fill="var(--ink2)"/></g>
+<text x="0" y="25" font-size="13" font-weight="700" fill="var(--tile-ink)" text-anchor="middle">歩数</text></g>
+<g transform="translate(316 336)">
+<rect x="-50" y="-26" width="100" height="62" rx="12" fill="#000" opacity=".16" transform="translate(5 8)"/>
+<rect x="-50" y="-20" width="100" height="58" rx="12" fill="var(--to1d)"/>
+<rect x="-50" y="-26" width="100" height="58" rx="12" fill="var(--to1)"/>
+<rect x="-46" y="-23" width="92" height="6" rx="3" fill="#fff" opacity=".25"/>
+<g transform="translate(0 -4)"><path d="M-6 6 L-10 18 L-4 15 L-1 20 L1 8Z M6 6 L10 18 L4 15 L1 20 L-1 8Z" fill="var(--od)"/><circle r="11" fill="var(--y)" stroke="var(--yd)" stroke-width="2"/><path d="M0 -6 l2 4 l4.5 .5 l-3.3 3 l1 4.5 l-4.2 -2.4 l-4.2 2.4 l1 -4.5 l-3.3 -3 l4.5 -.5z" fill="#fff"/></g>
+<text x="0" y="25" font-size="13" font-weight="700" fill="var(--tile-ink)" text-anchor="middle">バッジ</text></g>
+<g transform="translate(316 246)">
+<rect x="-50" y="-26" width="100" height="62" rx="12" fill="#000" opacity=".16" transform="translate(5 8)"/>
+<rect x="-50" y="-20" width="100" height="58" rx="12" fill="var(--to1d)"/>
+<rect x="-50" y="-26" width="100" height="58" rx="12" fill="var(--to1)"/>
+<rect x="-46" y="-23" width="92" height="6" rx="3" fill="#fff" opacity=".25"/>
+<g transform="translate(0 -4)"><rect x="-18" y="-12" width="36" height="22" rx="6" fill="var(--paper)"/><path d="M-8 10 L-12 17 L-1 10Z" fill="var(--paper)"/><text x="-6" y="4" font-size="11" font-weight="700" fill="var(--bd)" text-anchor="middle">A</text><text x="7" y="4" font-size="11" font-weight="700" fill="var(--od)" text-anchor="middle">B</text></g>
+<text x="0" y="25" font-size="13" font-weight="700" fill="var(--tile-ink)" text-anchor="middle">模擬体験</text></g>
+<g transform="translate(316 156)">
+<rect x="-50" y="-26" width="100" height="62" rx="12" fill="#000" opacity=".16" transform="translate(5 8)"/>
+<rect x="-50" y="-20" width="100" height="58" rx="12" fill="var(--to1d)"/>
+<rect x="-50" y="-26" width="100" height="58" rx="12" fill="var(--to1)"/>
+<rect x="-46" y="-23" width="92" height="6" rx="3" fill="#fff" opacity=".25"/>
+<g transform="translate(0 -4)"><circle r="10" fill="var(--y)"/><rect x="-5" y="9" width="10" height="7" rx="2" fill="var(--ink2)"/><path d="M-4 0 l4 -4 l4 4" stroke="var(--yd)" stroke-width="2" fill="none"/></g>
+<text x="0" y="25" font-size="13" font-weight="700" fill="var(--tile-ink)" text-anchor="middle">アイデアソン</text></g>
+<g transform="translate(84 400)"><ellipse cx="0" cy="18" rx="30" ry="7" fill="#000" opacity=".18"/><path d="M-12 16 L-6 -6 L6 -6 L12 16Z" fill="var(--bd)"/><circle cy="-12" r="10" fill="var(--b)"/><circle cx="-3" cy="-15" r="3" fill="#fff" opacity=".5"/><path d="M-6 -6 L6 -6 L12 16 L4 16Z" fill="#000" opacity=".15"/></g>
+<text x="84" y="442" font-size="15" font-weight="700" fill="var(--ink)" text-anchor="middle">国内 14件</text>
+<g transform="translate(316 400)"><ellipse cx="0" cy="18" rx="30" ry="7" fill="#000" opacity=".18"/><path d="M-12 16 L-6 -6 L6 -6 L12 16Z" fill="var(--od)"/><circle cy="-12" r="10" fill="var(--o)"/><circle cx="-3" cy="-15" r="3" fill="#fff" opacity=".5"/><path d="M-6 -6 L6 -6 L12 16 L4 16Z" fill="#000" opacity=".15"/></g>
+<text x="316" y="442" font-size="15" font-weight="700" fill="var(--ink)" text-anchor="middle">海外 13件</text>
+<g transform="translate(200 300)"><rect x="-58" y="-30" width="116" height="60" rx="10" fill="var(--paper)"/><path d="M-58 -4 L-70 4 L-58 8Z" fill="var(--paper)"/>
+<text x="0" y="-6" font-size="13" font-weight="500" fill="var(--ink)" text-anchor="middle">成果は参加率・</text><text x="0" y="14" font-size="13" font-weight="500" fill="var(--ink)" text-anchor="middle">満足度まで</text></g>
+<g transform="translate(200 200)"><rect x="-58" y="-30" width="116" height="60" rx="10" fill="var(--paper)"/><path d="M58 -4 L70 4 L58 8Z" fill="var(--paper)"/>
+<text x="0" y="-6" font-size="13" font-weight="500" fill="var(--ink)" text-anchor="middle">有名な数字の</text><text x="0" y="14" font-size="13" font-weight="500" fill="var(--ink)" text-anchor="middle">多くは出どころ不明</text></g>
+<g transform="translate(200 60)"><ellipse cx="0" cy="60" rx="34" ry="7" fill="#000" opacity=".2"/><rect x="-3" y="10" width="6" height="50" fill="var(--ink2)"/>
+<path d="M0 -40 L40 0 L0 40 L-40 0Z" fill="#9c8c00" transform="translate(3 4)"/><path d="M0 -40 L40 0 L0 40 L-40 0Z" fill="#ffe600"/><path d="M0 -34 L34 0 L0 34 L-34 0Z" fill="none" stroke="#151514" stroke-width="3"/>
+<rect x="-3.5" y="-20" width="7" height="22" rx="3" fill="#151514"/><circle cy="12" r="4.5" fill="#151514"/></g>
+<text x="200" y="142" font-size="14" font-weight="700" fill="var(--ink)" text-anchor="middle">設計しだいで逆効果も</text>
+</svg></div>
+</div>
+</header>
+
+<div class="band" style="padding-block:0">
+<nav class="scroll in" aria-label="ページ内の移動">
+<a href="#count">種類ごとの件数</a><a href="#labels">確かさのラベル</a><a href="#jp">国内の事例</a><a href="#os">海外の事例</a><a href="#caution">注意点と教訓</a><a href="#sopha">SOPHAへのヒント</a><a href="#limits">調べ方の限界</a>
+</nav>
+</div>
+
+<section class="band" id="count">
+<div class="in">
+<h2>種類ごとの件数</h2>
+<p class="punch">国内は<span class="eb">催しと感謝のポイント</span>に寄り、海外は学習と採用のゲーム化に寄っています。</p>
+<div class="brow"><div class="bl">社内eスポーツ大会</div><div class="bb">
+<div class="bar"><span class="fj" style="width:60%"></span><span class="v">国内 3</span></div>
+<div class="bar"><span class="fo" style="width:0%"></span><span class="v">海外 0</span></div>
+</div></div><div class="brow"><div class="bl">ピアボーナス・社内コイン</div><div class="bb">
+<div class="bar"><span class="fj" style="width:80%"></span><span class="v">国内 4</span></div>
+<div class="bar"><span class="fo" style="width:0%"></span><span class="v">海外 0</span></div>
+</div></div><div class="brow"><div class="bl">謎解き・ボードゲーム研修</div><div class="bb">
+<div class="bar"><span class="fj" style="width:40%"></span><span class="v">国内 2</span></div>
+<div class="bar"><span class="fo" style="width:0%"></span><span class="v">海外 0</span></div>
+</div></div><div class="brow"><div class="bl">LEGO SERIOUS PLAY</div><div class="bb">
+<div class="bar"><span class="fj" style="width:20%"></span><span class="v">国内 1</span></div>
+<div class="bar"><span class="fo" style="width:0%"></span><span class="v">海外 0</span></div>
+</div></div><div class="brow"><div class="bl">歩数・健康チャレンジ</div><div class="bb">
+<div class="bar"><span class="fj" style="width:40%"></span><span class="v">国内 2</span></div>
+<div class="bar"><span class="fo" style="width:20%"></span><span class="v">海外 1</span></div>
+</div></div><div class="brow"><div class="bl">メタバース・バーチャルオフィス</div><div class="bb">
+<div class="bar"><span class="fj" style="width:20%"></span><span class="v">国内 1</span></div>
+<div class="bar"><span class="fo" style="width:0%"></span><span class="v">海外 0</span></div>
+</div></div><div class="brow"><div class="bl">学習のゲーム化（バッジ・ランク）</div><div class="bb">
+<div class="bar"><span class="fj" style="width:0%"></span><span class="v">国内 0</span></div>
+<div class="bar"><span class="fo" style="width:100%"></span><span class="v">海外 5</span></div>
+</div></div><div class="brow"><div class="bl">採用・研修シミュレーション</div><div class="bb">
+<div class="bar"><span class="fj" style="width:20%"></span><span class="v">国内 1</span></div>
+<div class="bar"><span class="fo" style="width:100%"></span><span class="v">海外 5</span></div>
+</div></div><div class="brow"><div class="bl">アイデアソン（Jam）</div><div class="bb">
+<div class="bar"><span class="fj" style="width:0%"></span><span class="v">国内 0</span></div>
+<div class="bar"><span class="fo" style="width:20%"></span><span class="v">海外 1</span></div>
+</div></div><div class="brow"><div class="bl">業務のゲーム化</div><div class="bb">
+<div class="bar"><span class="fj" style="width:0%"></span><span class="v">国内 0</span></div>
+<div class="bar"><span class="fo" style="width:20%"></span><span class="v">海外 1</span></div>
+</div></div>
+<p class="sub" style="margin-top:16px">種類の分け方はこのページで付けたものです。表に入れなかった参考事例は数えていません。</p>
+</div>
+</section>
+
+<section class="band plane" id="labels">
+<div class="in">
+<h2>確かさのラベル</h2>
+<p class="punch">各カードの成果には出どころの確かさを4段階で付けました。<span class="eo">二次情報・要注意</span>の数字はそのまま引用しないでください。</p>
+<div class="legend">
+<div><span class="chip c-P">一次資料</span><p>企業自身の発表、公的資料、論文など。ただし企業の自己申告も含みます。</p></div>
+<div><span class="chip c-R">報道・導入事例</span><p>報道や、導入を手がけた業者のプレスリリース・導入事例。宣伝の性格があり、因果の書き方が甘くなりやすいものです。</p></div>
+<div><span class="chip c-S">二次情報・要注意</span><p>まとめ記事などで、元のデータまでたどれない数字。記事どうしで食い違うものも含みます。</p></div>
+<div><span class="chip c-U">未確認</span><p>成果や数値が、検索結果では確かめられなかったもの。</p></div>
+</div>
+<p class="sub" style="margin-top:20px">国内の事例はすべて、検索結果の抜粋と要約から書いています。原文のページは開けていません。海外の事例も、本文まで読めたページは少数です。</p>
+</div>
+</section>
+
+<section class="band" id="jp">
+<div class="in">
+<h2>国内の事例（14件）</h2>
+<p class="punch">数字が出ているのは凸版、ウイングアーク1st、PwC、日阪製作所などに限られ、どれも<span class="eo">参加の度合い</span>を測った数字です。</p>
+<div class="grp" id="jp-es">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="社内eスポーツ大会のイメージ：大画面の対戦を、社員が対戦台で操作し、各拠点が小窓で応援している">
+
+<defs><linearGradient id="wjpes" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--wall2)"/></linearGradient></defs>
+<rect width="320" height="140" fill="url(#wjpes)"/><rect y="140" width="320" height="60" fill="var(--floor)"/>
+<rect y="140" width="320" height="3" fill="var(--floor2)"/>
+<defs><linearGradient id="gjpes" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--scr2)"/><stop offset="1" stop-color="var(--scr)"/></linearGradient></defs>
+<rect x="40" y="12" width="240" height="98" rx="6" fill="var(--ink2)"/>
+<rect x="46" y="18" width="228" height="86" rx="3" fill="url(#gjpes)"/>
+<rect x="46" y="88" width="228" height="16" fill="#3a4a66"/>
+<rect x="56" y="26" width="86" height="7" rx="2" fill="var(--y)"/><rect x="178" y="26" width="86" height="7" rx="2" fill="var(--o)"/>
+<rect x="120" y="26" width="22" height="7" fill="#3a4a66"/>
+<text x="160" y="34" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">VS</text>
+<circle cx="92" cy="58" r="8" fill="var(--glow)"/><rect x="84" y="67" width="16" height="22" rx="5" fill="var(--glow)"/><rect x="99" y="70" width="20" height="5" rx="2.5" fill="var(--glow)"/>
+<circle cx="226" cy="56" r="9" fill="var(--o)"/><rect x="217" y="66" width="18" height="23" rx="5" fill="var(--o)"/><rect x="203" y="74" width="16" height="5" rx="2.5" fill="var(--o)"/>
+<path d="M120 60 l6 -3 l-2 6 l6 0 l-6 4" stroke="#fff" stroke-width="2" fill="none"/>
+<g transform="translate(6 16)"><rect width="28" height="20" rx="3" fill="var(--scr)"/><circle cx="14" cy="9" r="4" fill="var(--sk)"/><path d="M6 20 Q14 11 22 20Z" fill="var(--b)"/></g>
+<g transform="translate(286 16)"><rect width="28" height="20" rx="3" fill="var(--scr)"/><circle cx="14" cy="9" r="4" fill="var(--sk)"/><path d="M6 20 Q14 11 22 20Z" fill="var(--t)"/></g><g transform="translate(6 40)"><rect width="28" height="20" rx="3" fill="var(--scr)"/><circle cx="14" cy="9" r="4" fill="var(--sk)"/><path d="M6 20 Q14 11 22 20Z" fill="var(--t)"/></g>
+<g transform="translate(286 40)"><rect width="28" height="20" rx="3" fill="var(--scr)"/><circle cx="14" cy="9" r="4" fill="var(--sk)"/><path d="M6 20 Q14 11 22 20Z" fill="var(--o)"/></g><g transform="translate(6 64)"><rect width="28" height="20" rx="3" fill="var(--scr)"/><circle cx="14" cy="9" r="4" fill="var(--sk)"/><path d="M6 20 Q14 11 22 20Z" fill="var(--o)"/></g>
+<g transform="translate(286 64)"><rect width="28" height="20" rx="3" fill="var(--scr)"/><circle cx="14" cy="9" r="4" fill="var(--sk)"/><path d="M6 20 Q14 11 22 20Z" fill="var(--glow)"/></g><g transform="translate(6 88)"><rect width="28" height="20" rx="3" fill="var(--scr)"/><circle cx="14" cy="9" r="4" fill="var(--sk)"/><path d="M6 20 Q14 11 22 20Z" fill="var(--glow)"/></g>
+<g transform="translate(286 88)"><rect width="28" height="20" rx="3" fill="var(--scr)"/><circle cx="14" cy="9" r="4" fill="var(--sk)"/><path d="M6 20 Q14 11 22 20Z" fill="var(--b)"/></g>
+<ellipse cx="160" cy="186" rx="130" ry="9" fill="var(--sh)"/>
+<rect x="56" y="114" width="208" height="10" rx="2" fill="var(--paper)"/><rect x="56" y="124" width="208" height="40" fill="var(--floor2)"/>
+<rect x="214" y="124" width="50" height="40" fill="#000" opacity=".12"/>
+<rect x="92" y="104" width="46" height="12" rx="2" fill="var(--ink2)"/><rect x="92" y="104" width="46" height="3" fill="#fff" opacity=".2"/><line x1="104" y1="104" x2="104" y2="92" stroke="var(--line)" stroke-width="3"/><circle cx="104" cy="90" r="5" fill="var(--o)"/><circle cx="120" cy="109" r="3" fill="var(--y)"/><circle cx="129" cy="109" r="3" fill="var(--b)"/><rect x="182" y="104" width="46" height="12" rx="2" fill="var(--ink2)"/><rect x="182" y="104" width="46" height="3" fill="#fff" opacity=".2"/><line x1="194" y1="104" x2="194" y2="92" stroke="var(--line)" stroke-width="3"/><circle cx="194" cy="90" r="5" fill="var(--o)"/><circle cx="210" cy="109" r="3" fill="var(--y)"/><circle cx="219" cy="109" r="3" fill="var(--b)"/>
+
+<g transform="translate(118 150) scale(1)">
+<path d="M-26 34 Q-26 0 0 0 Q26 0 26 34 Z" fill="var(--ink2)"/>
+<path d="M8 2 Q26 6 26 34 L10 34 Z" fill="#000" opacity=".18"/>
+<circle cx="0" cy="-14" r="14" fill="var(--hair)"/>
+<path d="M-14 -12 Q-12 -27 2 -28 Q-8 -20 -10 -10 Z" fill="#fff" opacity=".18"/>
+</g>
+<g transform="translate(204 150) scale(1)">
+<path d="M-26 34 Q-26 0 0 0 Q26 0 26 34 Z" fill="var(--bd)"/>
+<path d="M8 2 Q26 6 26 34 L10 34 Z" fill="#000" opacity=".18"/>
+<circle cx="0" cy="-14" r="14" fill="var(--hair)"/>
+<path d="M-14 -12 Q-12 -27 2 -28 Q-8 -20 -10 -10 Z" fill="#fff" opacity=".18"/>
+</g>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>社内eスポーツ大会<span class="n">3件</span></h3><p>社員や家族が同じゲームで対戦し、拠点をまたいで観戦する大会です。</p></div>
+</div>
+<div class="cards"><article class="card" id="jp1">
+<p class="kind">社内eスポーツ大会</p>
+<h4>凸版印刷（現TOPPANホールディングス）</h4>
+<p class="geo">日本・印刷・情報</p>
+<p class="tool">「eスポーツフェスティバル2021」。格闘ゲーム『ストリートファイターV』とサッカーゲームのオンライン大会（自社主催）</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>予選に全国で約1000人が参加。イベント後のアンケートで約8割が「満足」と回答。</span><small>検索結果の要約にあった数値で、原文は未確認。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>コロナ禍で開けなくなった2年に1回の全社運動会の代わり。在宅勤務で減った会話を補う。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>対戦</span><span>チーム（全国15拠点をつなぐ）</span><span>観戦（YouTube Live・Zoom）</span></span><small>グループ従業員約5万人と家族が対象。幹部も技を練習し、幹部同士の対戦が盛り上がった。上海凸版と国内選抜チームのエキシビションもあった。</small></dd>
+<dt>時期</dt><dd>2021年</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.itmedia.co.jp/news/article/2103/12/1210312054/">ITmedia（2021-03）</a></li><li><a href="https://www.rodo.co.jp/news/101426/">労働新聞</a></li><li><a href="https://www.itmedia.co.jp/news/spv/2103/12/news054.html">ITmedia</a></li><li><a href="https://news.mynavi.jp/article/e-Sports_review-46/">マイナビニュース</a></li><li><a href="https://saiganak.com/ja/event/toppan-esports-festival-2021/">Saiga NAK</a></li><li><a href="https://diamond.jp/articles/-/278109">ダイヤモンド・オンライン</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://www.itmedia.co.jp/news/article/2103/12/1210312054/">ITmedia 記事</a></li><li><a href="https://saiganak.com/ja/event/toppan-esports-festival-2021/">Saiga NAK イベントページ</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article><article class="card" id="jp2">
+<p class="kind">社内eスポーツ大会</p>
+<h4>カプコン</h4>
+<p class="geo">日本・ゲーム</p>
+<p class="tool">自社タイトルを使った社内eスポーツ大会（自社主催）</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>社員とその家族約450人が参加。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>社内交流の促進と福利厚生。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>対戦</span><span>家族も参加</span></span><small>社長は、社内イベントとして開きたい企業があれば協力すると述べた。</small></dd>
+<dt>時期</dt><dd>2018〜2019年ごろ（時期は未確認。記事の日付も未確認）</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://newswitch.jp/p/18482">ニュースイッチ「戦って社内交流促進！カプコン、福利厚生にeスポーツ提案」</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://newswitch.jp/p/18482">ニュースイッチ記事</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article><article class="card" id="jp3">
+<p class="kind">社内eスポーツ大会</p>
+<h4>西松建設</h4>
+<p class="geo">日本・建設</p>
+<p class="tool">「N JOY CUP」（運営: SCARZ）</p>
+<ul class="res"><li><span class="chip c-U">未確認</span><span>成果の数値は検索結果になし。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>拠点をまたいだ社内コミュニケーションの活性化。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>チーム対戦（全国の拠点をつなぐ）</span><span>クイズ（自社が手がけた物件の場所を当てる）</span></span></dd>
+<dt>時期</dt><dd>2026年8月発表</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://animeanime.jp/release/prtimes/20260820/306800.html">アニメ！アニメ！（PR TIMES転載、2026-08-20）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://animeanime.jp/release/prtimes/20260820/306800.html">PR TIMES転載ページ</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="jp-pb">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="ピアボーナスのイメージ：スマホの画面に、同僚へ送ったポイントと感謝のカードが並び、横に社内コインが積まれている">
+
+<defs><linearGradient id="wjppb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--wall2)"/></linearGradient></defs>
+<rect width="320" height="150" fill="url(#wjppb)"/><rect y="150" width="320" height="50" fill="var(--floor)"/>
+<rect y="150" width="320" height="3" fill="var(--floor2)"/>
+<ellipse cx="166" cy="192" rx="62" ry="6" fill="var(--sh)"/>
+<rect x="104" y="10" width="114" height="182" rx="18" fill="var(--ink2)"/>
+<rect x="206" y="22" width="8" height="158" rx="4" fill="#000" opacity=".2"/>
+<rect x="111" y="24" width="98" height="156" rx="7" fill="var(--paper)"/>
+<rect x="117" y="32" width="86" height="40" rx="6" fill="var(--wall)"/>
+<circle cx="128" cy="44" r="6" fill="var(--b)"/>
+<path d="M137 44 h12 m-4 -4 l4 4 l-4 4" stroke="var(--line)" stroke-width="2" fill="none"/>
+<circle cx="158" cy="44" r="6" fill="var(--o)"/>
+<text x="186" y="48" font-size="11" font-weight="700" fill="var(--bd)" text-anchor="middle">+40pt</text>
+<rect x="123" y="56" width="50" height="4" rx="2" fill="var(--line)"/>
+<rect x="123" y="63" width="34" height="4" rx="2" fill="var(--line)" opacity=".6"/>
+<circle cx="193" cy="62" r="6" fill="var(--y)"/><path d="M190 63 l2 2 l4 -5" stroke="var(--ink2)" stroke-width="1.6" fill="none"/><rect x="117" y="80" width="86" height="40" rx="6" fill="var(--wall)"/>
+<circle cx="128" cy="92" r="6" fill="var(--t)"/>
+<path d="M137 92 h12 m-4 -4 l4 4 l-4 4" stroke="var(--line)" stroke-width="2" fill="none"/>
+<circle cx="158" cy="92" r="6" fill="var(--b)"/>
+<text x="186" y="96" font-size="11" font-weight="700" fill="var(--bd)" text-anchor="middle">+40pt</text>
+<rect x="123" y="104" width="42" height="4" rx="2" fill="var(--line)"/>
+<rect x="123" y="111" width="40" height="4" rx="2" fill="var(--line)" opacity=".6"/>
+<circle cx="193" cy="110" r="6" fill="var(--y)"/><path d="M190 111 l2 2 l4 -5" stroke="var(--ink2)" stroke-width="1.6" fill="none"/><rect x="117" y="128" width="86" height="40" rx="6" fill="var(--wall)"/>
+<circle cx="128" cy="140" r="6" fill="var(--o)"/>
+<path d="M137 140 h12 m-4 -4 l4 4 l-4 4" stroke="var(--line)" stroke-width="2" fill="none"/>
+<circle cx="158" cy="140" r="6" fill="var(--t)"/>
+<text x="186" y="144" font-size="11" font-weight="700" fill="var(--bd)" text-anchor="middle">+40pt</text>
+<rect x="123" y="152" width="34" height="4" rx="2" fill="var(--line)"/>
+<rect x="123" y="159" width="46" height="4" rx="2" fill="var(--line)" opacity=".6"/>
+<circle cx="193" cy="158" r="6" fill="var(--y)"/><path d="M190 159 l2 2 l4 -5" stroke="var(--ink2)" stroke-width="1.6" fill="none"/>
+<ellipse cx="58" cy="178" rx="28" ry="9" fill="var(--yd)"/><ellipse cx="58" cy="175" rx="28" ry="9" fill="var(--y)"/><ellipse cx="58" cy="168" rx="28" ry="9" fill="var(--yd)"/><ellipse cx="58" cy="165" rx="28" ry="9" fill="var(--y)"/><ellipse cx="58" cy="158" rx="28" ry="9" fill="var(--yd)"/><ellipse cx="58" cy="155" rx="28" ry="9" fill="var(--y)"/><ellipse cx="58" cy="148" rx="28" ry="9" fill="var(--yd)"/><ellipse cx="58" cy="145" rx="28" ry="9" fill="var(--y)"/><ellipse cx="58" cy="138" rx="28" ry="9" fill="var(--yd)"/><ellipse cx="58" cy="135" rx="28" ry="9" fill="var(--y)"/>
+<ellipse cx="58" cy="135" rx="18" ry="5" fill="none" stroke="var(--yd)" stroke-width="2"/>
+<ellipse cx="58" cy="186" rx="40" ry="6" fill="var(--sh)" opacity=".6"/>
+<g transform="translate(262 62) rotate(-14)"><ellipse rx="22" ry="22" fill="var(--yd)" transform="translate(3 2)"/><circle r="22" fill="var(--y)"/><circle r="15" fill="none" stroke="var(--yd)" stroke-width="2.5"/><text x="0" y="5" font-size="13" font-weight="700" fill="var(--ink2)" text-anchor="middle">pt</text></g>
+<g transform="translate(266 128) rotate(10)"><ellipse rx="16" ry="16" fill="var(--yd)" transform="translate(2 2)"/><circle r="16" fill="var(--y)"/><circle r="10" fill="none" stroke="var(--yd)" stroke-width="2"/></g>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>ピアボーナス・社内コイン<span class="n">4件</span></h3><p>社員どうしが感謝のメッセージと一緒にポイントやコインを贈り合う仕組みです。</p></div>
+</div>
+<div class="cards"><article class="card" id="jp4">
+<p class="kind">ピアボーナス・社内コイン</p>
+<h4>京急イーエックスイン</h4>
+<p class="geo">日本・ホテル</p>
+<p class="tool">Unipos（提供: Unipos株式会社）</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>コロナ禍で受けた離職の痛手から「大幅に回復」したと発表。他店舗や本社の動きがタイムラインで見えるようになった。</span><small>提供元のリリース。</small></li><li><span class="chip c-U">未確認</span><span>離職率の具体的な数値。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>ノートに明記なし。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>ポイント（毎週400ポイントを同僚へ贈る）</span><span>感謝のメッセージ</span><span>タイムライン</span></span><small>チャットツールとも連携できる（Unipos共通の仕組み）。</small></dd>
+<dt>時期</dt><dd>発表日は未確認</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://prtimes.jp/main/html/rd/p/000000179.000036775.html">PR TIMES</a></li><li><a href="https://boxil.jp/mag/a4510/">BOXIL（仕組み）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://prtimes.jp/main/html/rd/p/000000179.000036775.html">PR TIMES リリース</a></li></ul><small>画面や写真が載っているかは未確認です。</small><small>Unipos公式の導入事例ページはURL未取得。</small></dd>
+</dl></details>
+</article><article class="card" id="jp5">
+<p class="kind">ピアボーナス・社内コイン</p>
+<h4>アイル</h4>
+<p class="geo">日本・IT（業務システム）</p>
+<p class="tool">Unipos</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>コロナ禍でも離職率を下げたと紹介。</span></li><li><span class="chip c-U">未確認</span><span>離職率の数値。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>全社的なコミュニケーション施策のきっかけ。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>ポイント</span><span>感謝のメッセージ</span></span></dd>
+<dt>時期</dt><dd>5年間の運用を公開（始めた年は未確認）</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://voix.jp/?p=79836">VOIX</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://voix.jp/?p=79836">VOIX 記事</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article><article class="card" id="jp6">
+<p class="kind">ピアボーナス・社内コイン</p>
+<h4>日阪製作所</h4>
+<p class="geo">日本・製造（機械）</p>
+<p class="tool">Unipos</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>利用率70%を達成。好意的な反応も多かった。</span><small>検索結果の要約から。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>ウェルビーイング（心身ともに満たされた状態）の向上。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>ポイント</span><span>表彰制度との組み合わせ</span></span><small>経営理念を体現した社員を表彰している。</small></dd>
+<dt>時期</dt><dd>未確認</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://jinjibu.jp/hrt/article/detl/techsolution/2101/">日本の人事部 HRテック</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>未確認（ノートに記載なし）。</small></dd>
+</dl></details>
+</article><article class="card" id="jp7">
+<p class="kind">ピアボーナス・社内コイン</p>
+<h4>塚田農場プラス</h4>
+<p class="geo">日本・飲食</p>
+<p class="tool">THANKS GIFT（提供: Take Action）</p>
+<ul class="res"><li><span class="chip c-U">未確認</span><span>この会社の成果は検索結果になし。</span></li><li><span class="chip c-S">二次情報・要注意</span><span>社名のない利用者レビューに「社員間のコミュニケーションが活発になった」。</span><small>レビューサイトの匿名の声。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>コミュニケーションの課題の解決、会社の理念（MVV）の浸透、エンゲージメント（仕事への愛着）の向上。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>社内コイン（ギフトカードなどに交換できる）</span><span>ありがとうカード</span></span><small>提供元の説明では2016年のリリース以来1,000社以上に導入。</small></dd>
+<dt>時期</dt><dd>未確認</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://webtan.impress.co.jp/r/prtimes/items/000000118.000048488">Web担当者Forum（PR TIMES転載）</a></li><li><a href="https://www.itreview.jp/products/thanks-gift/profile">ITreview</a></li><li><a href="https://strate.biz/?p=90419">strate.biz</a></li><li><a href="https://www.itreview.jp/products/thanks-gift/reviews/168361">ITreview レビュー</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://webtan.impress.co.jp/r/prtimes/items/000000118.000048488">PR TIMES転載</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="jp-nz">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="謎解き・ボードゲーム研修のイメージ：テーブルに伏せたカード、封筒、暗号の紙、鍵、虫めがねが広がり、壁に残り時間のタイマーが映っている">
+
+<defs><linearGradient id="wjpnz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--wall2)"/></linearGradient></defs>
+<rect width="320" height="104" fill="url(#wjpnz)"/><rect y="104" width="320" height="96" fill="var(--floor)"/>
+<rect y="104" width="320" height="3" fill="var(--floor2)"/>
+<rect x="104" y="10" width="112" height="52" rx="5" fill="var(--ink2)"/><rect x="109" y="15" width="102" height="42" rx="3" fill="var(--scr)"/>
+<text x="160" y="45" font-size="24" font-weight="700" fill="var(--glow)" text-anchor="middle">12:30</text>
+<polygon points="22,112 298,112 316,196 4,196" fill="var(--wood)"/>
+<polygon points="22,112 298,112 300,118 20,118" fill="#fff" opacity=".2"/>
+<g transform="translate(46 150) rotate(-18)"><rect x="-13" y="-19" width="26" height="38" rx="3" fill="#000" opacity=".18" transform="translate(2 3)"/><rect x="-13" y="-19" width="26" height="38" rx="3" fill="var(--b)"/><rect x="-9" y="-15" width="18" height="30" rx="2" fill="none" stroke="var(--paper)" stroke-width="1.5"/><text x="0" y="5" font-size="14" font-weight="700" fill="var(--paper)" text-anchor="middle">?</text></g><g transform="translate(70 142) rotate(-6)"><rect x="-13" y="-19" width="26" height="38" rx="3" fill="#000" opacity=".18" transform="translate(2 3)"/><rect x="-13" y="-19" width="26" height="38" rx="3" fill="var(--b)"/><rect x="-9" y="-15" width="18" height="30" rx="2" fill="none" stroke="var(--paper)" stroke-width="1.5"/><text x="0" y="5" font-size="14" font-weight="700" fill="var(--paper)" text-anchor="middle">?</text></g><g transform="translate(94 140) rotate(8)"><rect x="-13" y="-19" width="26" height="38" rx="3" fill="#000" opacity=".18" transform="translate(2 3)"/><rect x="-13" y="-19" width="26" height="38" rx="3" fill="var(--b)"/><rect x="-9" y="-15" width="18" height="30" rx="2" fill="none" stroke="var(--paper)" stroke-width="1.5"/><text x="0" y="5" font-size="14" font-weight="700" fill="var(--paper)" text-anchor="middle">?</text></g><g transform="translate(118 146) rotate(20)"><rect x="-13" y="-19" width="26" height="38" rx="3" fill="#000" opacity=".18" transform="translate(2 3)"/><rect x="-13" y="-19" width="26" height="38" rx="3" fill="var(--b)"/><rect x="-9" y="-15" width="18" height="30" rx="2" fill="none" stroke="var(--paper)" stroke-width="1.5"/><text x="0" y="5" font-size="14" font-weight="700" fill="var(--paper)" text-anchor="middle">?</text></g>
+<g transform="translate(160 158) rotate(-4)"><rect x="-30" y="-20" width="60" height="40" fill="#000" opacity=".15" transform="translate(3 3)"/><rect x="-30" y="-20" width="60" height="40" fill="var(--paper)"/><path d="M-30 -20 L0 4 L30 -20" stroke="var(--line)" stroke-width="2" fill="none"/><circle cy="4" r="6" fill="var(--o)"/></g>
+<g transform="translate(236 150) rotate(6)"><rect x="-34" y="-26" width="68" height="52" fill="#000" opacity=".15" transform="translate(3 3)"/><rect x="-34" y="-26" width="68" height="52" fill="var(--paper)"/>
+<path d="M-26 14 Q-12 -14 4 4 T26 -16" stroke="var(--o)" stroke-width="2" stroke-dasharray="4 3" fill="none"/><path d="M20 -20 l8 8 m0 -8 l-8 8" stroke="var(--o)" stroke-width="2.5"/>
+<text x="-18" y="-8" font-size="12" font-weight="700" fill="var(--bd)" text-anchor="middle">◇△○</text></g>
+<g transform="translate(288 178) rotate(-30)"><circle r="7" fill="none" stroke="var(--yd)" stroke-width="4"/><rect x="6" y="-2" width="20" height="4" fill="var(--yd)"/><rect x="20" y="0" width="3" height="6" fill="var(--yd)"/></g>
+<g transform="translate(84 184)"><line x1="10" y1="-4" x2="26" y2="6" stroke="var(--ink2)" stroke-width="5" stroke-linecap="round"/><circle r="11" fill="var(--glow)" opacity=".5"/><circle r="11" fill="none" stroke="var(--ink2)" stroke-width="3"/></g>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>謎解き・ボードゲーム研修<span class="n">2件</span></h3><p>チームで謎を解いたり、会話型のカードゲームを遊んだりする研修です。</p></div>
+</div>
+<div class="cards"><article class="card" id="jp8">
+<p class="kind">謎解き・ボードゲーム研修</p>
+<h4>日本商工会議所（経済団体で、企業ではない）</h4>
+<p class="geo">日本・団体</p>
+<p class="tool">謎解きゲーム研修「ミズカラ」（提供: ハレガケ）</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>若手・中堅職員約50名が参加。</span></li><li><span class="chip c-U">未確認</span><span>成果の数値。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>チームビルディング（チームづくり）。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>チーム</span><span>謎解き</span></span><small>提供元は新入社員研修向けに「企業理解」などのテーマを追加している。</small></dd>
+<dt>時期</dt><dd>2023年</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.gamer.ne.jp/press/1000004110/">Gamer（事例レポート）</a></li><li><a href="https://newscast.jp/news/1096841">newscast</a></li><li><a href="https://newscast.jp/news/8660117">newscast（企業理解研修）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://www.gamer.ne.jp/press/1000004110/">Gamer 事例レポート</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article><article class="card" id="jp9">
+<p class="kind">謎解き・ボードゲーム研修</p>
+<h4>LULL</h4>
+<p class="geo">日本・業種は未確認</p>
+<p class="tool">会話型ボードゲーム「ito」</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>同期社員どうしの会話が活発になり、仲間意識が高まったことを確認。他部門への展開も検討中。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>中途入社者の不安を減らし、研修の満足度を上げる。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>協力型</span><span>数字のカードを言葉で表して小さい順に並べる</span></span><small>遊び方は ito の一般的なルール。この事例での使い方は未確認。</small></dd>
+<dt>時期</dt><dd>2024年2月（若手の中途入社者向け研修に試験導入）</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.gamer.ne.jp/news/202402220022/">Gamer（2024-02-22）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://www.gamer.ne.jp/news/202402220022/">Gamer 記事</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="jp-lg">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="ブロックを使う研修のイメージ：机の上にブロックの山があり、塔と橋の作品と、説明の吹き出しがある">
+
+<defs><linearGradient id="wjplg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--wall2)"/></linearGradient></defs>
+<rect width="320" height="112" fill="url(#wjplg)"/><rect y="112" width="320" height="88" fill="var(--floor)"/>
+<rect y="112" width="320" height="3" fill="var(--floor2)"/>
+<polygon points="0,120 320,120 320,200 0,200" fill="var(--wood)"/><rect y="112" width="320" height="8" fill="var(--woodd)"/>
+<ellipse cx="88" cy="170" rx="54" ry="8" fill="#000" opacity=".15"/>
+<rect x="64" y="149" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="64" y="149" width="3" height="6" fill="#fff" opacity=".3"/><rect x="80" y="149" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="80" y="149" width="3" height="6" fill="#fff" opacity=".3"/><rect x="96" y="149" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="96" y="149" width="3" height="6" fill="#fff" opacity=".3"/><rect x="112" y="149" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="112" y="149" width="3" height="6" fill="#fff" opacity=".3"/><rect x="60" y="154" width="64" height="16" rx="1.5" fill="var(--b)"/><rect x="118" y="154" width="6" height="16" fill="var(--bd)"/><rect x="60" y="154" width="64" height="2" fill="#fff" opacity=".3"/><rect x="72" y="127" width="9" height="6" rx="1.5" fill="var(--o)"/><rect x="72" y="127" width="3" height="6" fill="#fff" opacity=".3"/><rect x="88" y="127" width="9" height="6" rx="1.5" fill="var(--o)"/><rect x="88" y="127" width="3" height="6" fill="#fff" opacity=".3"/><rect x="104" y="127" width="9" height="6" rx="1.5" fill="var(--o)"/><rect x="104" y="127" width="3" height="6" fill="#fff" opacity=".3"/><rect x="68" y="132" width="48" height="16" rx="1.5" fill="var(--o)"/><rect x="110" y="132" width="6" height="16" fill="var(--od)"/><rect x="68" y="132" width="48" height="2" fill="#fff" opacity=".3"/><rect x="72" y="105" width="9" height="6" rx="1.5" fill="var(--y)"/><rect x="72" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="88" y="105" width="9" height="6" rx="1.5" fill="var(--y)"/><rect x="88" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="104" y="105" width="9" height="6" rx="1.5" fill="var(--y)"/><rect x="104" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="68" y="110" width="48" height="16" rx="1.5" fill="var(--y)"/><rect x="110" y="110" width="6" height="16" fill="var(--yd)"/><rect x="68" y="110" width="48" height="2" fill="#fff" opacity=".3"/><rect x="80" y="83" width="9" height="6" rx="1.5" fill="var(--t)"/><rect x="80" y="83" width="3" height="6" fill="#fff" opacity=".3"/><rect x="96" y="83" width="9" height="6" rx="1.5" fill="var(--t)"/><rect x="96" y="83" width="3" height="6" fill="#fff" opacity=".3"/><rect x="76" y="88" width="32" height="16" rx="1.5" fill="var(--t)"/><rect x="102" y="88" width="6" height="16" fill="var(--td)"/><rect x="76" y="88" width="32" height="2" fill="#fff" opacity=".3"/><rect x="80" y="61" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="80" y="61" width="3" height="6" fill="#fff" opacity=".3"/><rect x="96" y="61" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="96" y="61" width="3" height="6" fill="#fff" opacity=".3"/><rect x="76" y="66" width="32" height="16" rx="1.5" fill="var(--b)"/><rect x="102" y="66" width="6" height="16" fill="var(--bd)"/><rect x="76" y="66" width="32" height="2" fill="#fff" opacity=".3"/>
+<line x1="92" y1="62" x2="92" y2="30" stroke="var(--ink2)" stroke-width="3"/><path d="M93 30 L116 37 L93 44 Z" fill="var(--o)"/>
+<ellipse cx="226" cy="172" rx="70" ry="7" fill="#000" opacity=".15"/>
+<rect x="172" y="149" width="9" height="6" rx="1.5" fill="var(--t)"/><rect x="172" y="149" width="3" height="6" fill="#fff" opacity=".3"/><rect x="188" y="149" width="9" height="6" rx="1.5" fill="var(--t)"/><rect x="188" y="149" width="3" height="6" fill="#fff" opacity=".3"/><rect x="168" y="154" width="32" height="16" rx="1.5" fill="var(--t)"/><rect x="194" y="154" width="6" height="16" fill="var(--td)"/><rect x="168" y="154" width="32" height="2" fill="#fff" opacity=".3"/><rect x="172" y="127" width="9" height="6" rx="1.5" fill="var(--o)"/><rect x="172" y="127" width="3" height="6" fill="#fff" opacity=".3"/><rect x="188" y="127" width="9" height="6" rx="1.5" fill="var(--o)"/><rect x="188" y="127" width="3" height="6" fill="#fff" opacity=".3"/><rect x="168" y="132" width="32" height="16" rx="1.5" fill="var(--o)"/><rect x="194" y="132" width="6" height="16" fill="var(--od)"/><rect x="168" y="132" width="32" height="2" fill="#fff" opacity=".3"/><rect x="256" y="149" width="9" height="6" rx="1.5" fill="var(--t)"/><rect x="256" y="149" width="3" height="6" fill="#fff" opacity=".3"/><rect x="272" y="149" width="9" height="6" rx="1.5" fill="var(--t)"/><rect x="272" y="149" width="3" height="6" fill="#fff" opacity=".3"/><rect x="252" y="154" width="32" height="16" rx="1.5" fill="var(--t)"/><rect x="278" y="154" width="6" height="16" fill="var(--td)"/><rect x="252" y="154" width="32" height="2" fill="#fff" opacity=".3"/><rect x="256" y="127" width="9" height="6" rx="1.5" fill="var(--o)"/><rect x="256" y="127" width="3" height="6" fill="#fff" opacity=".3"/><rect x="272" y="127" width="9" height="6" rx="1.5" fill="var(--o)"/><rect x="272" y="127" width="3" height="6" fill="#fff" opacity=".3"/><rect x="252" y="132" width="32" height="16" rx="1.5" fill="var(--o)"/><rect x="278" y="132" width="6" height="16" fill="var(--od)"/><rect x="252" y="132" width="32" height="2" fill="#fff" opacity=".3"/><rect x="164" y="105" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="164" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="180" y="105" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="180" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="196" y="105" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="196" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="212" y="105" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="212" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="228" y="105" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="228" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="244" y="105" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="244" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="260" y="105" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="260" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="276" y="105" width="9" height="6" rx="1.5" fill="var(--b)"/><rect x="276" y="105" width="3" height="6" fill="#fff" opacity=".3"/><rect x="160" y="110" width="128" height="16" rx="1.5" fill="var(--b)"/><rect x="282" y="110" width="6" height="16" fill="var(--bd)"/><rect x="160" y="110" width="128" height="2" fill="#fff" opacity=".3"/>
+<rect x="200" y="83" width="9" height="6" rx="1.5" fill="var(--y)"/><rect x="200" y="83" width="3" height="6" fill="#fff" opacity=".3"/><rect x="216" y="83" width="9" height="6" rx="1.5" fill="var(--y)"/><rect x="216" y="83" width="3" height="6" fill="#fff" opacity=".3"/><rect x="232" y="83" width="9" height="6" rx="1.5" fill="var(--y)"/><rect x="232" y="83" width="3" height="6" fill="#fff" opacity=".3"/><rect x="196" y="88" width="48" height="16" rx="1.5" fill="var(--y)"/><rect x="238" y="88" width="6" height="16" fill="var(--yd)"/><rect x="196" y="88" width="48" height="2" fill="#fff" opacity=".3"/>
+<g transform="translate(150 188) rotate(-12)"><rect x="4" y="-5" width="9" height="6" rx="1.5" fill="var(--y)"/><rect x="4" y="-5" width="3" height="6" fill="#fff" opacity=".3"/><rect x="20" y="-5" width="9" height="6" rx="1.5" fill="var(--y)"/><rect x="20" y="-5" width="3" height="6" fill="#fff" opacity=".3"/><rect x="0" y="0" width="32" height="16" rx="1.5" fill="var(--y)"/><rect x="26" y="0" width="6" height="16" fill="var(--yd)"/><rect x="0" y="0" width="32" height="2" fill="#fff" opacity=".3"/></g>
+<g transform="translate(20 184) rotate(10)"><rect x="4" y="-5" width="9" height="6" rx="1.5" fill="var(--t)"/><rect x="4" y="-5" width="3" height="6" fill="#fff" opacity=".3"/><rect x="20" y="-5" width="9" height="6" rx="1.5" fill="var(--t)"/><rect x="20" y="-5" width="3" height="6" fill="#fff" opacity=".3"/><rect x="36" y="-5" width="9" height="6" rx="1.5" fill="var(--t)"/><rect x="36" y="-5" width="3" height="6" fill="#fff" opacity=".3"/><rect x="0" y="0" width="48" height="16" rx="1.5" fill="var(--t)"/><rect x="42" y="0" width="6" height="16" fill="var(--td)"/><rect x="0" y="0" width="48" height="2" fill="#fff" opacity=".3"/></g>
+<g transform="translate(286 182) rotate(-6)"><rect x="4" y="-5" width="9" height="6" rx="1.5" fill="var(--o)"/><rect x="4" y="-5" width="3" height="6" fill="#fff" opacity=".3"/><rect x="20" y="-5" width="9" height="6" rx="1.5" fill="var(--o)"/><rect x="20" y="-5" width="3" height="6" fill="#fff" opacity=".3"/><rect x="0" y="0" width="32" height="16" rx="1.5" fill="var(--o)"/><rect x="26" y="0" width="6" height="16" fill="var(--od)"/><rect x="0" y="0" width="32" height="2" fill="#fff" opacity=".3"/></g>
+<g transform="translate(212 28)"><rect x="0" y="0" width="88" height="38" rx="12" fill="var(--paper)"/><path d="M14 38 L8 52 L28 38 Z" fill="var(--paper)"/>
+<circle cx="28" cy="19" r="4" fill="var(--line)"/><circle cx="44" cy="19" r="4" fill="var(--line)"/><circle cx="60" cy="19" r="4" fill="var(--line)"/></g>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>LEGO SERIOUS PLAY<span class="n">1件</span></h3><p>ブロックで作品を作り、それを使って自分の考えを説明し合う研修の手法です。</p></div>
+</div>
+<div class="cards"><article class="card" id="jp10">
+<p class="kind">LEGO SERIOUS PLAY</p>
+<h4>ソフトバンク</h4>
+<p class="geo">日本・通信</p>
+<p class="tool">LEGO SERIOUS PLAY の社内ワークショップ</p>
+<ul class="res"><li><span class="chip c-P">一次資料</span><span>記事で紹介された回は、社員5名が参加。</span></li><li><span class="chip c-U">未確認</span><span>成果の記述はノートになし。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>自己理解を深め、今後のキャリアを考える。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>ブロックで作品を作り、説明し合う</span><span>3時間・9つのワーク</span></span><small>参考: 研修会社クック・ビジネスラボは受注100社以上・延べ6,000人以上と自社で掲載。LEGO社は2010年以降、認定ファシリテーター制度を続けておらず、「認定」の中身は提供元ごとに確かめる必要がある。</small></dd>
+<dt>時期</dt><dd>2019年11月の記事</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.softbank.jp/biz/blog/business/articles/201911/lego/">ソフトバンク ビジネスブログ（2019-11）</a></li><li><a href="https://jinjibu.jp/corporate/cookbizlabo/">日本の人事部（クック・ビジネスラボ）</a></li><li><a href="https://wikipedia.com/wiki/Lego_Serious_Play">Wikipedia</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://www.softbank.jp/biz/blog/business/articles/201911/lego/">ソフトバンク ブログ記事</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="jp-wk">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="歩数・健康チャレンジのイメージ：足あとが道をたどり、スマホに今日の歩数の円メーターとチーム別の棒グラフが出ている">
+
+<defs><linearGradient id="wjpwk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--wall2)"/></linearGradient></defs>
+<rect width="320" height="96" fill="url(#wjpwk)"/><rect y="96" width="320" height="104" fill="var(--floor)"/>
+<rect y="96" width="320" height="3" fill="var(--floor2)"/>
+<path d="M-10 196 C 60 170, 40 120, 120 118 S 170 96, 186 92" stroke="var(--floor2)" stroke-width="30" fill="none" stroke-linecap="round"/>
+<g transform="translate(20 178) rotate(50) scale(1)"><ellipse cx="0" cy="-6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="-6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(44 166) rotate(60) scale(0.95)"><ellipse cx="0" cy="6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(62 148) rotate(74) scale(0.9)"><ellipse cx="0" cy="-6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="-6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(86 134) rotate(84) scale(0.85)"><ellipse cx="0" cy="6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(110 126) rotate(94) scale(0.8)"><ellipse cx="0" cy="-6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="-6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(134 116) rotate(100) scale(0.75)"><ellipse cx="0" cy="6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(156 106) rotate(110) scale(0.7)"><ellipse cx="0" cy="-6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="-6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g>
+<ellipse cx="248" cy="190" rx="56" ry="6" fill="var(--sh)"/>
+<rect x="192" y="8" width="112" height="182" rx="18" fill="var(--ink2)"/><rect x="292" y="20" width="8" height="158" rx="4" fill="#000" opacity=".2"/>
+<rect x="199" y="22" width="98" height="156" rx="7" fill="var(--paper)"/>
+<circle cx="248" cy="68" r="32" fill="none" stroke="var(--wall2)" stroke-width="9"/>
+<circle cx="248" cy="68" r="32" fill="none" stroke="var(--t)" stroke-width="9" stroke-dasharray="150 201" stroke-linecap="round" transform="rotate(-90 248 68)"/>
+<g transform="translate(248 68) scale(.9)"><ellipse cx="-4" cy="2" rx="5" ry="9" fill="var(--td)"/><ellipse cx="6" cy="-4" rx="5" ry="9" fill="var(--td)"/></g>
+<rect x="208" y="118" width="80" height="10" rx="5" fill="var(--wall2)"/><rect x="208" y="118" width="79.2" height="10" rx="5" fill="var(--b)"/><rect x="208" y="136" width="80" height="10" rx="5" fill="var(--wall2)"/><rect x="208" y="136" width="63.36" height="10" rx="5" fill="var(--o)"/><rect x="208" y="154" width="80" height="10" rx="5" fill="var(--wall2)"/><rect x="208" y="154" width="46.2" height="10" rx="5" fill="var(--t)"/>
+<line x1="180" y1="88" x2="180" y2="56" stroke="var(--ink2)" stroke-width="2.5"/><path d="M181 56 L196 61 L181 66Z" fill="var(--o)"/>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>歩数・健康チャレンジ<span class="n">2件</span></h3><p>期間を決めて歩数を記録し、目標やチームの順位を競うイベントです。</p></div>
+</div>
+<div class="cards"><article class="card" id="jp11">
+<p class="kind">歩数・健康チャレンジ</p>
+<h4>アイシン軽金属</h4>
+<p class="geo">日本・製造（アルミ）</p>
+<p class="tool">サントリープラス「歩こうフェス」（提供: サントリー）</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>2024年度、全従業員を対象にした特定保健指導の実施率が89.5%。</span><small>販売元の事例。歩数イベントとの因果関係は示されていない。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>ノートに明記なし。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>歩数</span><span>チーム（有料プランで自由に組める）</span><span>歩数と達成率のレポート</span></span></dd>
+<dt>時期</dt><dd>2023年に導入</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.suntory.co.jp/softdrink/jihanki/solution/suntoryplus/case16.html">サントリー 導入企業インタビュー</a></li><li><a href="https://www.suntory.co.jp/softdrink/jihanki/solution/suntoryplus/aruko_fes/">サントリー 歩こうフェス</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://www.suntory.co.jp/softdrink/jihanki/solution/suntoryplus/aruko_fes/">歩こうフェス 公式ページ</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article><article class="card" id="jp12">
+<p class="kind">歩数・健康チャレンジ</p>
+<h4>ウイングアーク1st</h4>
+<p class="geo">日本・ソフトウェア</p>
+<p class="tool">ウォーキングアプリ（アプリ名・提供元は未確認）</p>
+<ul class="res"><li><span class="chip c-P">一次資料</span><span>全社イベントの参加率80%。</span><small>文部科学省の資料。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>ノートに明記なし。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>歩数</span><span>目標（10日間、毎日3,000歩）</span></span></dd>
+<dt>時期</dt><dd>2020年ごろ</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.mext.go.jp/sports/content/20210129-spt_kensport01-000012398_4.pdf">文部科学省資料（2021-01）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://www.mext.go.jp/sports/content/20210129-spt_kensport01-000012398_4.pdf">文科省資料PDF</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="jp-mv">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="メタバースのイベントのイメージ：仮想の会場にアバターが集まり、手前にVRゴーグルがある">
+<defs><linearGradient id="vjpmv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16203a"/><stop offset="1" stop-color="#2d4a8a"/></linearGradient></defs>
+<rect width="320" height="200" fill="url(#vjpmv)"/>
+<polygon points="0,200 320,200 230,104 90,104" fill="#24386a"/>
+<line x1="94" y1="104" x2="-110" y2="200" stroke="var(--glow)" stroke-width=".8" opacity=".35"/><line x1="116" y1="104" x2="-20" y2="200" stroke="var(--glow)" stroke-width=".8" opacity=".35"/><line x1="138" y1="104" x2="70" y2="200" stroke="var(--glow)" stroke-width=".8" opacity=".35"/><line x1="160" y1="104" x2="160" y2="200" stroke="var(--glow)" stroke-width=".8" opacity=".35"/><line x1="182" y1="104" x2="250" y2="200" stroke="var(--glow)" stroke-width=".8" opacity=".35"/><line x1="204" y1="104" x2="340" y2="200" stroke="var(--glow)" stroke-width=".8" opacity=".35"/><line x1="226" y1="104" x2="430" y2="200" stroke="var(--glow)" stroke-width=".8" opacity=".35"/>
+<line x1="0" y1="118" x2="320" y2="118" stroke="var(--glow)" stroke-width=".8" opacity=".3"/><line x1="0" y1="136" x2="320" y2="136" stroke="var(--glow)" stroke-width=".8" opacity=".3"/><line x1="0" y1="162" x2="320" y2="162" stroke="var(--glow)" stroke-width=".8" opacity=".3"/>
+<rect x="104" y="20" width="112" height="56" rx="4" fill="#0e1528"/><rect x="108" y="24" width="104" height="48" rx="2" fill="var(--glow)" opacity=".85"/>
+<rect x="118" y="34" width="60" height="6" rx="3" fill="#0e1528" opacity=".5"/><rect x="118" y="46" width="40" height="6" rx="3" fill="#0e1528" opacity=".35"/>
+<polygon points="84,92 236,92 246,104 74,104" fill="#3e5aa0"/>
+<g transform="translate(110 118) scale(0.55)"><ellipse cx="0" cy="30" rx="18" ry="5" fill="#000" opacity=".3"/><rect x="-14" y="-2" width="28" height="32" rx="12" fill="#ffd6a8"/><rect x="4" y="-2" width="10" height="32" rx="5" fill="#000" opacity=".12"/><circle cx="0" cy="-12" r="11" fill="#ffd6a8"/><circle cx="-4" cy="-15" r="3" fill="#fff" opacity=".6"/>
+<rect x="-20" y="-44" width="40" height="16" rx="8" fill="#fff"/><path d="M-4 -28 L0 -23 L4 -28Z" fill="#fff"/><rect x="-13" y="-38" width="26" height="4" rx="2" fill="#7a8599"/></g><g transform="translate(152 116) scale(0.5)"><ellipse cx="0" cy="30" rx="18" ry="5" fill="#000" opacity=".3"/><rect x="-14" y="-2" width="28" height="32" rx="12" fill="var(--y)"/><rect x="4" y="-2" width="10" height="32" rx="5" fill="#000" opacity=".12"/><circle cx="0" cy="-12" r="11" fill="var(--y)"/><circle cx="-4" cy="-15" r="3" fill="#fff" opacity=".6"/>
+<rect x="-20" y="-44" width="40" height="16" rx="8" fill="#fff"/><path d="M-4 -28 L0 -23 L4 -28Z" fill="#fff"/><rect x="-13" y="-38" width="26" height="4" rx="2" fill="#7a8599"/></g><g transform="translate(196 120) scale(0.55)"><ellipse cx="0" cy="30" rx="18" ry="5" fill="#000" opacity=".3"/><rect x="-14" y="-2" width="28" height="32" rx="12" fill="#a8e6dc"/><rect x="4" y="-2" width="10" height="32" rx="5" fill="#000" opacity=".12"/><circle cx="0" cy="-12" r="11" fill="#a8e6dc"/><circle cx="-4" cy="-15" r="3" fill="#fff" opacity=".6"/>
+<rect x="-20" y="-44" width="40" height="16" rx="8" fill="#fff"/><path d="M-4 -28 L0 -23 L4 -28Z" fill="#fff"/><rect x="-13" y="-38" width="26" height="4" rx="2" fill="#7a8599"/></g><g transform="translate(74 150) scale(0.8)"><ellipse cx="0" cy="30" rx="18" ry="5" fill="#000" opacity=".3"/><rect x="-14" y="-2" width="28" height="32" rx="12" fill="var(--o)"/><rect x="4" y="-2" width="10" height="32" rx="5" fill="#000" opacity=".12"/><circle cx="0" cy="-12" r="11" fill="var(--o)"/><circle cx="-4" cy="-15" r="3" fill="#fff" opacity=".6"/>
+<rect x="-20" y="-44" width="40" height="16" rx="8" fill="#fff"/><path d="M-4 -28 L0 -23 L4 -28Z" fill="#fff"/><rect x="-13" y="-38" width="26" height="4" rx="2" fill="#7a8599"/></g><g transform="translate(236 148) scale(0.8)"><ellipse cx="0" cy="30" rx="18" ry="5" fill="#000" opacity=".3"/><rect x="-14" y="-2" width="28" height="32" rx="12" fill="var(--glow)"/><rect x="4" y="-2" width="10" height="32" rx="5" fill="#000" opacity=".12"/><circle cx="0" cy="-12" r="11" fill="var(--glow)"/><circle cx="-4" cy="-15" r="3" fill="#fff" opacity=".6"/>
+<rect x="-20" y="-44" width="40" height="16" rx="8" fill="#fff"/><path d="M-4 -28 L0 -23 L4 -28Z" fill="#fff"/><rect x="-13" y="-38" width="26" height="4" rx="2" fill="#7a8599"/></g><g transform="translate(150 170) scale(1)"><ellipse cx="0" cy="30" rx="18" ry="5" fill="#000" opacity=".3"/><rect x="-14" y="-2" width="28" height="32" rx="12" fill="#ffffff"/><rect x="4" y="-2" width="10" height="32" rx="5" fill="#000" opacity=".12"/><circle cx="0" cy="-12" r="11" fill="#ffffff"/><circle cx="-4" cy="-15" r="3" fill="#fff" opacity=".6"/>
+<rect x="-20" y="-44" width="40" height="16" rx="8" fill="#fff"/><path d="M-4 -28 L0 -23 L4 -28Z" fill="#fff"/><rect x="-13" y="-38" width="26" height="4" rx="2" fill="#7a8599"/></g>
+<g transform="translate(266 176)"><path d="M-42 -6 Q-56 -30 -20 -30 L20 -30 Q56 -30 42 -6" stroke="#0e1528" stroke-width="5" fill="none"/>
+<rect x="-40" y="-22" width="80" height="34" rx="12" fill="#1c2233"/><rect x="-40" y="-22" width="80" height="8" rx="4" fill="#fff" opacity=".12"/><circle cx="-17" cy="-4" r="10" fill="var(--glow)" opacity=".8"/><circle cx="17" cy="-4" r="10" fill="var(--glow)" opacity=".8"/></g>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>メタバース・バーチャルオフィス<span class="n">1件</span></h3><p>アバター（分身のキャラクター）で仮想の会場に集まる催しです。</p></div>
+</div>
+<div class="cards"><article class="card" id="jp13">
+<p class="kind">メタバース・バーチャルオフィス</p>
+<h4>PwCコンサルティング（外資系の日本法人）</h4>
+<p class="geo">日本・コンサルティング</p>
+<p class="tool">複数のメタバース基盤と、VRゴーグル3,000台</p>
+<ul class="res"><li><span class="chip c-P">一次資料</span><span>3日間の総アクセス数は約8,800。</span></li><li><span class="chip c-P">一次資料</span><span>社員600名超のアンケートで、既存のオンラインツールのイベントより満足度と再参加の意向が高かった。</span></li><li><span class="chip c-P">一次資料</span><span>課題として「セットアップ」「VR酔い」「個人情報への不安」の3つを挙げた。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>全社員向けの社内イベント。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>アバター</span><span>仮想の会場</span></span><small>ポイントやクエストなど、ゲーム要素の中身は未確認。関連: PwCあらた有限責任監査法人は、対面で会ったことのない新入職員のためにVRゴーグルで入所式を行った。</small></dd>
+<dt>時期</dt><dd>2022年6月の3日間</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.pwc.com/jp/ja/knowledge/thoughtleadership/metaverse-event.html">PwC Japan</a></li><li><a href="https://www.pwc.com/jp/ja/knowledge/thoughtleadership/2022/assets/pdf/metaverse-event.pdf">PwC 資料PDF</a></li><li><a href="https://www.pwc.com/jp/ja/knowledge/column/assurance-transformation/dx-leader28.html">PwC コラム（入所式）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://www.pwc.com/jp/ja/knowledge/thoughtleadership/metaverse-event.html">PwC 事例ページ</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="jp-sm">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="採用・研修シミュレーションのイメージ：モニターに相手役の人物と質問の吹き出し、3つの選択肢のボタンが出ている">
+
+<defs><linearGradient id="wjpsm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--wall2)"/></linearGradient></defs>
+<rect width="320" height="150" fill="url(#wjpsm)"/><rect y="150" width="320" height="50" fill="var(--floor)"/>
+<rect y="150" width="320" height="3" fill="var(--floor2)"/>
+<ellipse cx="160" cy="190" rx="90" ry="7" fill="var(--sh)"/>
+<rect x="146" y="160" width="28" height="22" fill="var(--line)"/><ellipse cx="160" cy="184" rx="44" ry="6" fill="var(--ink2)"/>
+<rect x="34" y="8" width="252" height="158" rx="9" fill="var(--ink2)"/>
+<rect x="42" y="16" width="236" height="132" rx="3" fill="var(--paper)"/>
+<rect x="42" y="16" width="236" height="20" fill="var(--wall2)"/>
+<path d="M236 20 l3 6 l6 1 l-4.5 4 l1 6 l-5.5 -3 l-5.5 3 l1 -6 l-4.5 -4 l6 -1z" fill="var(--yd)"/><path d="M250 20 l3 6 l6 1 l-4.5 4 l1 6 l-5.5 -3 l-5.5 3 l1 -6 l-4.5 -4 l6 -1z" fill="var(--yd)"/><path d="M264 20 l3 6 l6 1 l-4.5 4 l1 6 l-5.5 -3 l-5.5 3 l1 -6 l-4.5 -4 l6 -1z" fill="var(--line)"/>
+<rect x="50" y="42" width="102" height="98" rx="4" fill="var(--wall)"/>
+<rect x="56" y="48" width="38" height="28" rx="2" fill="var(--sky)"/>
+<circle cx="112" cy="94" r="14" fill="var(--sk)"/><path d="M100 88 Q104 76 116 78 Q126 80 126 92 Q118 82 100 88Z" fill="var(--hair)"/>
+<path d="M88 140 Q88 112 112 112 Q136 112 136 140Z" fill="var(--b)"/><path d="M112 112 L106 124 L112 140 L118 124Z" fill="var(--paper)"/>
+<g transform="translate(60 52)"><rect width="0" height="0"/></g>
+<rect x="58" y="80" width="0" height="0"/>
+<g transform="translate(128 46)"><rect width="34" height="28" rx="8" fill="var(--o)"/><path d="M6 28 L2 38 L16 28Z" fill="var(--o)"/><text x="17" y="21" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">?</text></g>
+<rect x="166" y="50" width="102" height="24" rx="5" fill="var(--wall)" /><circle cx="180" cy="62" r="7" fill="var(--line)"/><text x="180" y="66" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">A</text><rect x="194" y="59" width="60" height="5" rx="2.5" fill="var(--line)"/><rect x="166" y="80" width="102" height="24" rx="5" fill="var(--bl)" stroke="var(--b)" stroke-width="2"/><circle cx="180" cy="92" r="7" fill="var(--b)"/><text x="180" y="96" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">B</text><rect x="194" y="89" width="50" height="5" rx="2.5" fill="var(--line)"/><rect x="166" y="110" width="102" height="24" rx="5" fill="var(--wall)" /><circle cx="180" cy="122" r="7" fill="var(--line)"/><text x="180" y="126" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">C</text><rect x="194" y="119" width="40" height="5" rx="2.5" fill="var(--line)"/>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>採用・研修シミュレーション<span class="n">1件</span></h3><p>仕事の場面を模したゲームで、商談や職場の判断を体験させるものです。</p></div>
+</div>
+<div class="cards"><article class="card" id="jp14">
+<p class="kind">採用・研修シミュレーション</p>
+<h4>社名非公開（約150社）</h4>
+<p class="geo">日本・各業種</p>
+<p class="tool">管理職向けのビジネスゲーム研修「部課長ゲーム」</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>約150社が導入。</span><small>提供元の発表。</small></li><li><span class="chip c-U">未確認</span><span>導入企業の名前と成果の数値。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>管理職の研修。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>シミュレーション</span><span>AIが受講者の行動を分析し、一人ずつ振り返りを返す</span></span></dd>
+<dt>時期</dt><dd>発表日は未確認</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://webtan.impress.co.jp/r/prtimes/items/000000009.000056947">Web担当者Forum（PR TIMES転載）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://webtan.impress.co.jp/r/prtimes/items/000000009.000056947">PR TIMES転載</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article></div>
+</div>
+<h3>参考（件数には入れていない事例）</h3>
+<ul class="ref"><li>日立システムズ：2回目の社内eスポーツ大会に、社長、社員、採用内定者など約70人が参加。<small><a href="https://newswitch.jp/p/19038">ニュースイッチ</a></small></li><li>シイエム・シイ：社員と家族がオンラインで楽しめる社内eスポーツ大会を実施（検索結果の要約による）。<small><a href="https://www.bcnretail.com/topics_detail9/20200722_182986.html">BCN（2020-07）</a></small></li><li>マーダーミステリー研修：提供会社が宿泊型の研修（2025-07）や、離職率の改善を狙う研修（2025-02）を発表。社名つきの導入事例と効果の検証は見つからなかった。<small><a href="https://www.gamer.ne.jp/news/202507260026/">Gamer</a>／<a href="https://jinjibu.jp/news/detl/24723/">日本の人事部</a></small></li><li>Works Human Intelligence：2022年の新入社員研修で、在宅の新卒社員が oVice（バーチャルオフィス）上の先輩に話を聞きに行けるようにした。<small><a href="https://ovice.in/ja/magazine/2023/04/19/welcomestep">oVice マガジン（2023-04）</a></small></li><li>ライフィ：経営陣と全従業員が参加する歩数競争（2カ月間、年2〜3回程度）。<small><a href="https://www.sports-tokyo-info.metro.tokyo.lg.jp/company/r04archive/data/16_lify.pdf">東京都 資料PDF</a></small></li></ul>
+</div>
+</section>
+
+<section class="band" id="os" style="padding-top:0">
+<div class="in">
+<h2>海外の事例（13件）</h2>
+<p class="punch">一次資料までたどれた数字はSalesforce、Cisco、IBM、Virgin Pulse の4社分です。Deloitte と PwC ハンガリーの有名な数字は<span class="eo">使い回し</span>とみなしたほうが安全です。</p>
+<div class="grp" id="os-wk">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="歩数・健康チャレンジのイメージ：足あとが道をたどり、スマホに今日の歩数の円メーターとチーム別の棒グラフが出ている">
+
+<defs><linearGradient id="woswk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--wall2)"/></linearGradient></defs>
+<rect width="320" height="96" fill="url(#woswk)"/><rect y="96" width="320" height="104" fill="var(--floor)"/>
+<rect y="96" width="320" height="3" fill="var(--floor2)"/>
+<path d="M-10 196 C 60 170, 40 120, 120 118 S 170 96, 186 92" stroke="var(--floor2)" stroke-width="30" fill="none" stroke-linecap="round"/>
+<g transform="translate(20 178) rotate(50) scale(1)"><ellipse cx="0" cy="-6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="-6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(44 166) rotate(60) scale(0.95)"><ellipse cx="0" cy="6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(62 148) rotate(74) scale(0.9)"><ellipse cx="0" cy="-6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="-6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(86 134) rotate(84) scale(0.85)"><ellipse cx="0" cy="6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(110 126) rotate(94) scale(0.8)"><ellipse cx="0" cy="-6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="-6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(134 116) rotate(100) scale(0.75)"><ellipse cx="0" cy="6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g><g transform="translate(156 106) rotate(110) scale(0.7)"><ellipse cx="0" cy="-6" rx="9" ry="5" fill="var(--ink2)" opacity=".7"/><ellipse cx="-11" cy="-6" rx="4" ry="4" fill="var(--ink2)" opacity=".7"/></g>
+<ellipse cx="248" cy="190" rx="56" ry="6" fill="var(--sh)"/>
+<rect x="192" y="8" width="112" height="182" rx="18" fill="var(--ink2)"/><rect x="292" y="20" width="8" height="158" rx="4" fill="#000" opacity=".2"/>
+<rect x="199" y="22" width="98" height="156" rx="7" fill="var(--paper)"/>
+<circle cx="248" cy="68" r="32" fill="none" stroke="var(--wall2)" stroke-width="9"/>
+<circle cx="248" cy="68" r="32" fill="none" stroke="var(--t)" stroke-width="9" stroke-dasharray="150 201" stroke-linecap="round" transform="rotate(-90 248 68)"/>
+<g transform="translate(248 68) scale(.9)"><ellipse cx="-4" cy="2" rx="5" ry="9" fill="var(--td)"/><ellipse cx="6" cy="-4" rx="5" ry="9" fill="var(--td)"/></g>
+<rect x="208" y="118" width="80" height="10" rx="5" fill="var(--wall2)"/><rect x="208" y="118" width="79.2" height="10" rx="5" fill="var(--b)"/><rect x="208" y="136" width="80" height="10" rx="5" fill="var(--wall2)"/><rect x="208" y="136" width="63.36" height="10" rx="5" fill="var(--o)"/><rect x="208" y="154" width="80" height="10" rx="5" fill="var(--wall2)"/><rect x="208" y="154" width="46.2" height="10" rx="5" fill="var(--t)"/>
+<line x1="180" y1="88" x2="180" y2="56" stroke="var(--ink2)" stroke-width="2.5"/><path d="M181 56 L196 61 L181 66Z" fill="var(--o)"/>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>歩数・健康チャレンジ<span class="n">1件</span></h3><p>期間を決めて歩数を記録し、目標やチームの順位を競うイベントです。</p></div>
+</div>
+<div class="cards"><article class="card" id="os13">
+<p class="kind">歩数・健康チャレンジ</p>
+<h4>Virgin Pulse（現 Personify Health）</h4>
+<p class="geo">豪州発・世界展開・健康増進サービス</p>
+<p class="tool">「Global Challenge」</p>
+<ul class="res"><li><span class="chip c-P">一次資料</span><span>参加前後の自己申告アンケート（n=18,653）で、幸福度・ストレス・睡眠・生産性が改善。生産性の改善は1.6〜3.2%。</span><small>査読あり。ただし自己申告で、比べる対照群がない。</small></li><li><span class="chip c-R">報道・導入事例</span><span>Shire で3,300人以上がチームを組み、合計で地球60周分歩いた。</span><small>PR。「参加者の75%が1日1万歩を達成」などは Virgin Pulse 自身の発表。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>健康増進。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>チーム（7人ほど）</span><span>約100日間の歩数</span><span>仮想の世界一周ルート</span></span></dd>
+<dt>時期</dt><dd>研究の対象は2016年5〜9月のプログラム</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6231840">JMIR 2018（PMC6231840）</a></li><li><a href="https://app.3blmedia.com/news/shire-employees-circle-globe-60-times-part-virgin-pulse-global-challenge">3BL Media</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>未確認（ノートに記載なし）。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="os-ln">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="学習のゲーム化のイメージ：山道を旗のある段階ごとに登り、手前のプロフィールにバッジ、階級の盾、進み具合のメーターが並ぶ">
+<defs><linearGradient id="kosln" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky)"/><stop offset="1" stop-color="var(--wall)"/></linearGradient></defs>
+<rect width="320" height="200" fill="url(#kosln)"/>
+<path d="M0 120 L60 66 L104 100 L170 34 L240 92 L280 64 L320 96 L320 200 L0 200Z" fill="var(--mt1)"/>
+<path d="M170 34 L196 56 L182 54 L170 62 L160 50Z" fill="var(--paper)"/>
+<path d="M0 150 L70 104 L130 136 L210 90 L320 146 L320 200 L0 200Z" fill="var(--mt2)"/>
+<path d="M210 90 L320 146 L320 200 L250 200Z" fill="#000" opacity=".1"/>
+<path d="M120 196 L168 160 L140 140 L196 116 L178 96 L212 80" stroke="var(--paper)" stroke-width="3" stroke-dasharray="5 4" fill="none"/>
+<line x1="168" y1="160" x2="168" y2="136" stroke="var(--ink2)" stroke-width="2"/><path d="M169 136 L184 141 L169 146Z" fill="var(--y)"/><line x1="196" y1="116" x2="196" y2="92" stroke="var(--ink2)" stroke-width="2"/><path d="M197 92 L212 97 L197 102Z" fill="var(--o)"/><line x1="212" y1="80" x2="212" y2="56" stroke="var(--ink2)" stroke-width="2"/><path d="M213 56 L228 61 L213 66Z" fill="var(--b)"/>
+<g transform="translate(14 108)"><rect width="184" height="82" rx="10" fill="#000" opacity=".15" transform="translate(3 4)"/><rect width="184" height="82" rx="10" fill="var(--paper)"/>
+<circle cx="24" cy="24" r="13" fill="var(--sk)"/><path d="M11 34 Q24 18 37 34Z" fill="var(--b)"/>
+<path d="M52 12 L70 12 L70 28 Q61 38 52 28Z" fill="var(--y)"/><path d="M61 12 L70 12 L70 28 Q66 33 61 35Z" fill="var(--yd)"/>
+<rect x="80" y="16" width="92" height="9" rx="4.5" fill="var(--wall2)"/><rect x="80" y="16" width="60" height="9" rx="4.5" fill="var(--b)"/>
+<circle cx="26" cy="60" r="14" fill="var(--od)"/><circle cx="25" cy="59" r="12" fill="var(--o)"/><path d="M25 52 l3 5 l5 1 l-4 3 l1 5 l-5 -3 l-5 3 l1 -5 l-4 -3 l5 -1z" fill="#fff" opacity=".85"/><circle cx="66" cy="60" r="14" fill="var(--td)"/><circle cx="65" cy="59" r="12" fill="var(--t)"/><path d="M65 52 l3 5 l5 1 l-4 3 l1 5 l-5 -3 l-5 3 l1 -5 l-4 -3 l5 -1z" fill="#fff" opacity=".85"/><circle cx="106" cy="60" r="14" fill="var(--bd)"/><circle cx="105" cy="59" r="12" fill="var(--b)"/><path d="M105 52 l3 5 l5 1 l-4 3 l1 5 l-5 -3 l-5 3 l1 -5 l-4 -3 l5 -1z" fill="#fff" opacity=".85"/><circle cx="146" cy="60" r="14" fill="var(--yd)"/><circle cx="145" cy="59" r="12" fill="var(--y)"/><path d="M145 52 l3 5 l5 1 l-4 3 l1 5 l-5 -3 l-5 3 l1 -5 l-4 -3 l5 -1z" fill="#fff" opacity=".85"/></g>
+<g transform="translate(262 140)"><path d="M-14 10 L-22 46 L-10 40 L-4 52 L2 16Z" fill="var(--od)"/><path d="M14 10 L22 46 L10 40 L4 52 L-2 16Z" fill="var(--o)"/><circle r="26" fill="var(--yd)"/><circle cx="-1" cy="-1" r="24" fill="var(--y)"/><circle cx="-1" cy="-1" r="16" fill="none" stroke="var(--yd)" stroke-width="3"/></g>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>学習のゲーム化（バッジ・ランク）<span class="n">5件</span></h3><p>講座の修了やクイズにポイント、バッジ、ランク、順位表を付ける仕組みです。</p></div>
+</div>
+<div class="cards"><article class="card" id="os2">
+<p class="kind">学習のゲーム化（バッジ・ランク）</p>
+<h4>Salesforce</h4>
+<p class="geo">米国・SaaS（ネットで使うソフト）</p>
+<p class="tool">Trailhead（社員・顧客・パートナー向けの学習の場）</p>
+<ul class="res"><li><span class="chip c-P">一次資料</span><span>3年で累計500万バッジ、チャレンジ2,200万回以上。</span></li><li><span class="chip c-P">一次資料</span><span>Amazon の3か月の社内チャレンジで、社員500人以上が1万バッジ超を獲得し、Salesforce 認定資格の取得者が168%増えた。</span><small>Salesforce 自身の発表。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>スキルの習得とコミュニティづくり。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>バッジ</span><span>ポイント</span><span>ランク（Scout から Ranger まで。Ranger はバッジ100個・5万ポイント）</span><span>順位表（社内向けアプリ「Trail Tracker」）</span></span></dd>
+<dt>時期</dt><dd>2014年ごろ（記事から逆算した推定）</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://trailhead.salesforce.com/content/learn/modules/trailhead-road-to-ranger/learn-about-trailblazer-ranks">Trailhead「Learn About Trailblazer Ranks」</a></li><li><a href="https://trailhead.salesforce.com/content/learn/modules/trailhead-for-companies/get-started-using-trailhead-in-your-company">Trailhead for Companies</a></li><li><a href="https://www.salesforce.com/news/stories/trailblazers-hit-milestone-of-five-million-badges-earned-on-trailhead/">Salesforce News</a></li><li><a href="https://www.salesforce.com/blog/amazon-invests-in-employees-futures-with-skills-development-on-trailhead/">Salesforce Blog（Amazon事例）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://trailhead.salesforce.com/">trailhead.salesforce.com</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article><article class="card" id="os3">
+<p class="kind">学習のゲーム化（バッジ・ランク）</p>
+<h4>Deloitte</h4>
+<p class="geo">米国・コンサルティング</p>
+<p class="tool">Deloitte Leadership Academy（Badgeville が研修サイトにポイントとバッジを追加）</p>
+<ul class="res"><li><span class="chip c-S">二次情報・要注意</span><span>「修了時間が50%短縮」「1日あたりの利用者が46.6%増」。</span><small>元データが見つからない。「37%増」は何の数字か確認できなかった。</small></li><li><span class="chip c-R">報道・導入事例</span><span>遊びとして楽しくても、学習成果につながっているのかという疑問も出ている。</span><small>TrainingZone の論評。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>経営層の研修。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>ポイント</span><span>バッジ（修了した講座の数に応じて）</span></span></dd>
+<dt>時期</dt><dd>2012年初め</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.cio.com/article/286292/social-media-how-gamification-reshapes-corporate-training.html">CIO.com</a></li><li><a href="https://prnewswire.com/news-releases/deloitte-digital-gamifies-executive-training-with-badgeville-150793855.html">Badgeville のプレスリリース（2012-05）</a></li><li><a href="https://www.cornerstoneondemand.com/resources/article/5-companies-using-gamification-boost-business-results/">Cornerstone OnDemand のまとめ記事</a></li><li><a href="https://trainingzone.co.uk/style-over-substance/">TrainingZone</a></li><li><a href="https://www2.deloitte.com/us/en/insights/focus/behavioral-economics/gaming-away-leadership-gap-developing-leaders.htm">Deloitte Insights</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>公式の画面ページは見つからなかった（Badgeville は事業を終えている）。</small></dd>
+</dl></details>
+</article><article class="card" id="os5">
+<p class="kind">学習のゲーム化（バッジ・ランク）</p>
+<h4>Cisco</h4>
+<p class="geo">米国・ネットワーク機器</p>
+<p class="tool">Social Media Training Program（社員研修）</p>
+<ul class="res"><li><span class="chip c-P">一次資料</span><span>開始から2年足らずで、51か国の社員が社内講座を延べ1万8,000以上受講し、認定はほぼ800件。</span><small>Cisco 自身のブログ。</small></li><li><span class="chip c-S">二次情報・要注意</span><span>「650人以上が認定、受講1万3,000以上」。</span><small>Cornerstone のまとめ。数字の違いは時期の違いと考えられる。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>社員のソーシャルメディア研修。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>3段階の認定（Specialist・Strategist・Master）</span><span>4つの専門分野</span><span>バッジ</span><span>チームの課題</span></span></dd>
+<dt>時期</dt><dd>2012年ごろ（Master の認定証の例が2013年4月発行）</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.gamification.co/2014/02/05/cisco-drives-social-media-training-gamification">Gamification.co（2014）</a></li><li><a href="https://news-blogs.cisco.com/socialmedia/do-i-really-have-to-share">Cisco Blogs</a></li><li><a href="https://www.slideshare.net/slideshow/cisco-social-media-master-level-certification/61315537">SlideShare（認定証）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>未確認（ノートに記載なし）。</small></dd>
+</dl></details>
+</article><article class="card" id="os11">
+<p class="kind">学習のゲーム化（バッジ・ランク）</p>
+<h4>Walmart Logistics（提供: Axonify）</h4>
+<p class="geo">米国・カナダ・小売の物流</p>
+<p class="tool">Axonify のマイクロラーニング（1日数分のクイズ）</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>任意参加なのに、参加率は常に90%超。</span></li><li><span class="chip c-R">報道・導入事例</span><span>パイロットで、記録対象の事故が54%減。</span><small>提供元（ベンダー）の事例。</small></li><li><span class="chip c-S">二次情報・要注意</span><span>「事故36%減・12か月で58万5,000ドル節約」「知識15%向上」。</span><small>資料によって数字がそろわない。Walmart の副社長は具体的な数字を言っていない。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>安全教育。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>クイズ</span><span>ゲームの要素</span><span>安全をテーマにした順位表</span></span><small>パイロットは8つの物流センター（2012年ごろ）。その後、物流部門の7万5,000人以上に広げた。</small></dd>
+<dt>時期</dt><dd>2012年ごろから</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://talkbusiness.net/2014/03/gaming-software-helps-walmart-logistics-improve-safety-education-culture/">Talk Business 2014</a></li><li><a href="https://www.ishn.com/articles/98017-how-walmart-logistics-trains-75000-employees">ISHN</a></li><li><a href="https://axonify.com/blog/walmart-asks-have-you-axonified-today/">Axonify 事例</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://axonify.com/">axonify.com（製品ページ）</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article><article class="card" id="os12">
+<p class="kind">学習のゲーム化（バッジ・ランク）</p>
+<h4>Infosys</h4>
+<p class="geo">インド・ITサービス</p>
+<p class="tool">「InfyPark」</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>公開から数時間で8,000人以上が参加。</span><small>Infosys 側の情報が元。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>新入社員と既存社員の両方に、企業文化と価値観を伝える。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>シナリオ型のゲーム</span><span>ポイント</span><span>順位表</span></span><small>関連: 社内の人員配置の仕組み「Accelerate」には、クリケットをテーマにした順位表がある。</small></dd>
+<dt>時期</dt><dd>2014年8月</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.peoplematters.in/article/training-development/using-gamification-employee-engagement-12387">People Matters</a></li><li><a href="https://www.business-standard.com/article/management/learning-is-the-name-of-the-game-116070300639_1.html">Business Standard 2016</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>未確認（ノートに記載なし）。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="os-sm">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="採用・研修シミュレーションのイメージ：モニターに相手役の人物と質問の吹き出し、3つの選択肢のボタンが出ている">
+
+<defs><linearGradient id="wossm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--wall2)"/></linearGradient></defs>
+<rect width="320" height="150" fill="url(#wossm)"/><rect y="150" width="320" height="50" fill="var(--floor)"/>
+<rect y="150" width="320" height="3" fill="var(--floor2)"/>
+<ellipse cx="160" cy="190" rx="90" ry="7" fill="var(--sh)"/>
+<rect x="146" y="160" width="28" height="22" fill="var(--line)"/><ellipse cx="160" cy="184" rx="44" ry="6" fill="var(--ink2)"/>
+<rect x="34" y="8" width="252" height="158" rx="9" fill="var(--ink2)"/>
+<rect x="42" y="16" width="236" height="132" rx="3" fill="var(--paper)"/>
+<rect x="42" y="16" width="236" height="20" fill="var(--wall2)"/>
+<path d="M236 20 l3 6 l6 1 l-4.5 4 l1 6 l-5.5 -3 l-5.5 3 l1 -6 l-4.5 -4 l6 -1z" fill="var(--yd)"/><path d="M250 20 l3 6 l6 1 l-4.5 4 l1 6 l-5.5 -3 l-5.5 3 l1 -6 l-4.5 -4 l6 -1z" fill="var(--yd)"/><path d="M264 20 l3 6 l6 1 l-4.5 4 l1 6 l-5.5 -3 l-5.5 3 l1 -6 l-4.5 -4 l6 -1z" fill="var(--line)"/>
+<rect x="50" y="42" width="102" height="98" rx="4" fill="var(--wall)"/>
+<rect x="56" y="48" width="38" height="28" rx="2" fill="var(--sky)"/>
+<circle cx="112" cy="94" r="14" fill="var(--sk)"/><path d="M100 88 Q104 76 116 78 Q126 80 126 92 Q118 82 100 88Z" fill="var(--hair)"/>
+<path d="M88 140 Q88 112 112 112 Q136 112 136 140Z" fill="var(--b)"/><path d="M112 112 L106 124 L112 140 L118 124Z" fill="var(--paper)"/>
+<g transform="translate(60 52)"><rect width="0" height="0"/></g>
+<rect x="58" y="80" width="0" height="0"/>
+<g transform="translate(128 46)"><rect width="34" height="28" rx="8" fill="var(--o)"/><path d="M6 28 L2 38 L16 28Z" fill="var(--o)"/><text x="17" y="21" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">?</text></g>
+<rect x="166" y="50" width="102" height="24" rx="5" fill="var(--wall)" /><circle cx="180" cy="62" r="7" fill="var(--line)"/><text x="180" y="66" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">A</text><rect x="194" y="59" width="60" height="5" rx="2.5" fill="var(--line)"/><rect x="166" y="80" width="102" height="24" rx="5" fill="var(--bl)" stroke="var(--b)" stroke-width="2"/><circle cx="180" cy="92" r="7" fill="var(--b)"/><text x="180" y="96" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">B</text><rect x="194" y="89" width="50" height="5" rx="2.5" fill="var(--line)"/><rect x="166" y="110" width="102" height="24" rx="5" fill="var(--wall)" /><circle cx="180" cy="122" r="7" fill="var(--line)"/><text x="180" y="126" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">C</text><rect x="194" y="119" width="40" height="5" rx="2.5" fill="var(--line)"/>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>採用・研修シミュレーション<span class="n">5件</span></h3><p>仕事の場面を模したゲームで、商談や職場の判断を体験させるものです。</p></div>
+</div>
+<div class="cards"><article class="card" id="os4">
+<p class="kind">採用・研修シミュレーション</p>
+<h4>SAP</h4>
+<p class="geo">ドイツ・ソフトウェア</p>
+<p class="tool">Roadwarrior（営業研修のゲーム）</p>
+<ul class="res"><li><span class="chip c-U">未確認</span><span>成果の数字は見つからなかった。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>営業担当の研修。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>商談のシミュレーション</span><span>ポイント</span><span>バッジ</span><span>レベル（同じ業界の顧客を何社か回ると次が開く）</span></span><small>事前に会社情報が渡され、実際の商談でも使えるメモが作られる。関連: SAP は2011年に社内ハッカソン「SAP Gamification Cup」を開いた。Roadwarrior が Badgeville で作られたかは未確認。</small></dd>
+<dt>時期</dt><dd>ノートに記載なし</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://ixdf.org/literature/book/gamification-at-work-designing-engaging-business-software/chapter-9-58-enterprise-gamification-examples">IxDF「Gamification at Work」第9章</a></li><li><a href="https://blogs.sap.com/2011/05/13/the-game-is-on-sap-gamification-cup/">SAP Blog 2011</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>未確認（ノートに記載なし）。</small></dd>
+</dl></details>
+</article><article class="card" id="os6">
+<p class="kind">採用・研修シミュレーション</p>
+<h4>Domino's</h4>
+<p class="geo">米国・豪州・飲食（ピザ）</p>
+<p class="tool">「Pizza Hero」（2012年の iPad ゲーム）と、豪州 Domino's Pizza Enterprises のゲーム化した研修アプリ</p>
+<ul class="res"><li><span class="chip c-U">未確認</span><span>成果の数字は確認できなかった。Pizza Hero が今も使われているかは不明。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>Pizza Hero はピザ作りの基準で腕前を評価し、のちに求人への応募も勧めた。豪州は国ごとにばらつく研修をそろえる。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>採点</span><span>アバター</span><span>仮想のバッジ（制服の帽子に付けるもの）</span></span></dd>
+<dt>時期</dt><dd>2012年（Pizza Hero）。豪州の研修アプリは未確認</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.pizzamarketplace.com/news/dominos-pizza-hero-ipad-game-adds-hiring-component">Pizza Marketplace</a></li><li><a href="https://business.adobe.com/customer-success-stories/dominos.html">Adobe 顧客事例（Learning Manager）</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://business.adobe.com/customer-success-stories/dominos.html">Adobe の事例ページ（研修アプリ）</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article><article class="card" id="os7">
+<p class="kind">採用・研修シミュレーション</p>
+<h4>Marriott</h4>
+<p class="geo">米国・ホテル</p>
+<p class="tool">「My Marriott Hotel」（Facebook ゲーム。開発: Evviva Brands）</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>公開から48時間で58か国、3週目には99か国のプレイヤーが遊んだ。</span><small>報道・PR。「採用プロセスの一部ではない」という担当者の発言もあり、記事によって位置づけが違う。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>採用とブランディング。2011年末までに世界で5万人を採用する目標があった。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>経営シミュレーション（まずホテルのキッチンから）</span><span>5言語に対応</span></span></dd>
+<dt>時期</dt><dd>2011年6月（6日とする記事と7日とする記事がある）</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.aol.com/news/2011-06-06-marriott-hotels-facebook-game.html">AOL News 2011</a></li><li><a href="https://workforce.com/news/marriott-hopes-to-win-with-facebook-game">Workforce</a></li><li><a href="https://www.hotel-online.com/News/PR2011_2nd/Jun11_SusanBarry.html">Hotel-Online 2011</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>未確認（ノートに記載なし）。</small></dd>
+</dl></details>
+</article><article class="card" id="os8">
+<p class="kind">採用・研修シミュレーション</p>
+<h4>PwC ハンガリー</h4>
+<p class="geo">ハンガリー・会計・コンサルティング</p>
+<p class="tool">「Multipoly」（開発: Games for Business）</p>
+<ul class="res"><li><span class="chip c-S">二次情報・要注意</span><span>「候補者の数が190%増」「3回のキャンペーン、1年半で応募が85%増」「ゲームは最長1時間半遊ばれた」。</span><small>採用担当の話を業界紙が伝えたもの。2つの数字は食い違っている。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>採用。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>チーム</span><span>実際の仕事に近いビジネス課題</span><span>能力ごとの課題</span></span><small>学術: ルンド大学の2016年の修士論文が人材担当者と新入社員の受け止め方を調べている。</small></dd>
+<dt>時期</dt><dd>ノートに導入年の記載なし（紹介記事は2015年）</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://shrm.org/topics-tools/news/hr-magazine/gamification-recruitment">SHRM</a></li><li><a href="https://www.gamification.co/2015/09/21/pwcs-multipoly-boosts-employee-recruitment-and-retention">Gamification.co（2015）</a></li><li><a href="https://lup.lub.lu.se/student-papers/search/publication/8883017">Lund University LUP</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>未確認（ノートに記載なし）。今も続いているかは不明。</small></dd>
+</dl></details>
+</article><article class="card" id="os9">
+<p class="kind">採用・研修シミュレーション</p>
+<h4>L'Oréal</h4>
+<p class="geo">フランス・化粧品</p>
+<p class="tool">「Reveal」（開発: Cubiks と TMP Worldwide）</p>
+<ul class="res"><li><span class="chip c-R">報道・導入事例</span><span>世界で約1万5,000人がプレイ（ある記事による）。</span></li><li><span class="chip c-R">報道・導入事例</span><span>2010年の National Graduate Recruitment Awards で受賞。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>新卒採用。学生が5部門の仕事を体験し、自分に合う職種について振り返りを受ける。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>アバター</span><span>5部門の仕事体験</span><span>最後にそのまま応募できる</span><span>10言語以上</span></span></dd>
+<dt>時期</dt><dd>2010年（1月とする資料と3月とする資料がある）</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://www.cosmeticsdesign-europe.com/Article/2010/02/04/Students-get-taste-of-corporate-life-with-L-Oreal-s-virtual-recruitment-game">Cosmetics Design Europe 2010</a></li><li><a href="https://newswire.ca/news-releases/loreal-launches-a-revolutionary-concept---reveal-by-loreal---firstmulti-vocation-business-game-to-unveil-hidden-talents-539672661.html">L'Oréal のプレスリリース（Newswire）</a></li><li><a href="https://www.onrec.com/news/news-archive/l%C3%ADor%C3%A8al-wins-national-graduate-recruitment-award">Onrec</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>未確認（ノートに記載なし）。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="os-jm">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="アイデアソンのイメージ：地球の上に参加者を示す光る点があり、アイデアの吹き出しがつながっている">
+<rect width="320" height="200" fill="var(--scr)"/>
+<defs><radialGradient id="josjm" cx=".35" cy=".35" r=".8"><stop offset="0" stop-color="#3a5590"/><stop offset="1" stop-color="#16213a"/></radialGradient></defs>
+<circle cx="160" cy="104" r="78" fill="url(#josjm)"/>
+<ellipse cx="160" cy="104" rx="78" ry="26" fill="none" stroke="var(--glow)" stroke-width=".8" opacity=".4"/>
+<ellipse cx="160" cy="104" rx="40" ry="78" fill="none" stroke="var(--glow)" stroke-width=".8" opacity=".4"/>
+<line x1="82" y1="104" x2="238" y2="104" stroke="var(--glow)" stroke-width=".8" opacity=".4"/>
+<path d="M118 70 Q132 58 150 66 Q160 80 146 92 Q128 96 120 86Z M170 110 Q190 100 204 112 Q206 132 186 140 Q170 132 170 110Z M126 120 Q138 116 142 128 Q136 140 126 134Z" fill="#4c6aa8"/>
+<circle cx="130" cy="76" r="5" fill="var(--glow)" opacity=".3"/><circle cx="130" cy="76" r="2.4" fill="var(--y)"/><circle cx="146" cy="84" r="5" fill="var(--glow)" opacity=".3"/><circle cx="146" cy="84" r="2.4" fill="var(--y)"/><circle cx="182" cy="118" r="5" fill="var(--glow)" opacity=".3"/><circle cx="182" cy="118" r="2.4" fill="var(--y)"/><circle cx="196" cy="126" r="5" fill="var(--glow)" opacity=".3"/><circle cx="196" cy="126" r="2.4" fill="var(--y)"/><circle cx="134" cy="126" r="5" fill="var(--glow)" opacity=".3"/><circle cx="134" cy="126" r="2.4" fill="var(--y)"/><circle cx="172" cy="70" r="5" fill="var(--glow)" opacity=".3"/><circle cx="172" cy="70" r="2.4" fill="var(--y)"/><circle cx="208" cy="92" r="5" fill="var(--glow)" opacity=".3"/><circle cx="208" cy="92" r="2.4" fill="var(--y)"/><circle cx="112" cy="104" r="5" fill="var(--glow)" opacity=".3"/><circle cx="112" cy="104" r="2.4" fill="var(--y)"/><circle cx="160" cy="150" r="5" fill="var(--glow)" opacity=".3"/><circle cx="160" cy="150" r="2.4" fill="var(--y)"/><circle cx="188" cy="60" r="5" fill="var(--glow)" opacity=".3"/><circle cx="188" cy="60" r="2.4" fill="var(--y)"/>
+<line x1="48" y1="42" x2="130" y2="76" stroke="var(--glow)" stroke-width="1" opacity=".6"/><rect x="16" y="22" width="66" height="40" rx="8" fill="var(--paper)"/><g transform="translate(31 40)"><circle r="7" fill="var(--y)"/><rect x="-3.5" y="6" width="7" height="5" rx="1" fill="var(--line)"/></g><rect x="44" y="34" width="30" height="4" rx="2" fill="var(--line)"/><rect x="44" y="44" width="22" height="4" rx="2" fill="var(--line)" opacity=".6"/><line x1="268" y1="50" x2="188" y2="60" stroke="var(--glow)" stroke-width="1" opacity=".6"/><rect x="236" y="30" width="66" height="40" rx="8" fill="var(--paper)"/><g transform="translate(251 48)"><circle r="7" fill="var(--y)"/><rect x="-3.5" y="6" width="7" height="5" rx="1" fill="var(--line)"/></g><rect x="264" y="42" width="30" height="4" rx="2" fill="var(--line)"/><rect x="264" y="52" width="22" height="4" rx="2" fill="var(--line)" opacity=".6"/><line x1="276" y1="156" x2="196" y2="126" stroke="var(--glow)" stroke-width="1" opacity=".6"/><rect x="244" y="136" width="66" height="40" rx="8" fill="var(--paper)"/><g transform="translate(259 154)"><circle r="7" fill="var(--y)"/><rect x="-3.5" y="6" width="7" height="5" rx="1" fill="var(--line)"/></g><rect x="272" y="148" width="30" height="4" rx="2" fill="var(--line)"/><rect x="272" y="158" width="22" height="4" rx="2" fill="var(--line)" opacity=".6"/><line x1="42" y1="160" x2="134" y2="126" stroke="var(--glow)" stroke-width="1" opacity=".6"/><rect x="10" y="140" width="66" height="40" rx="8" fill="var(--paper)"/><g transform="translate(25 158)"><circle r="7" fill="var(--y)"/><rect x="-3.5" y="6" width="7" height="5" rx="1" fill="var(--line)"/></g><rect x="38" y="152" width="30" height="4" rx="2" fill="var(--line)"/><rect x="38" y="162" width="22" height="4" rx="2" fill="var(--line)" opacity=".6"/>
+<rect x="126" y="188" width="6" height="8" rx="1" fill="var(--glow)" opacity="0.5"/><rect x="136" y="182" width="6" height="14" rx="1" fill="var(--glow)" opacity="0.5700000000000001"/><rect x="146" y="185" width="6" height="11" rx="1" fill="var(--glow)" opacity="0.64"/><rect x="156" y="176" width="6" height="20" rx="1" fill="var(--glow)" opacity="0.71"/><rect x="166" y="179" width="6" height="17" rx="1" fill="var(--glow)" opacity="0.78"/><rect x="176" y="170" width="6" height="26" rx="1" fill="var(--glow)" opacity="0.8500000000000001"/><rect x="186" y="166" width="6" height="30" rx="1" fill="var(--glow)" opacity="0.92"/>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>アイデアソン（Jam）<span class="n">1件</span></h3><p>期間を区切り、大勢がオンラインで同時にアイデアを出し合う催しです。</p></div>
+</div>
+<div class="cards"><article class="card" id="os10">
+<p class="kind">アイデアソン（Jam）</p>
+<h4>IBM</h4>
+<p class="geo">米国・IT</p>
+<p class="tool">Innovation Jam（オンラインで大勢が同時に議論する場）</p>
+<ul class="res"><li><span class="chip c-P">一次資料</span><span>約15万人（社内外）、104か国、アイデア4万6,000件以上。</span><small>MIT Sloan による。IBM Research の論文では「10万4,000人以上」、Irish Times では「約8万人」と食い違う。</small></li><li><span class="chip c-P">一次資料</span><span>10の新事業に1億ドルを投資（IBM の発表）。MIT Sloan は「かなり成功」としつつ、ほかの人の案を発展させる投稿は少なかったと指摘。</span></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>新しい事業のアイデアを集める。ゲームそのものではなく期間限定の催しと大人数の参加で組織を活気づける型。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>期間限定</span><span>大人数の参加</span><span>テーマ別の議論</span></span></dd>
+<dt>時期</dt><dd>2006年</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://sloanreview.mit.edu/?p=3052">MIT Sloan Management Review</a></li><li><a href="https://research.ibm.com/publications/looking-for-great-ideas-analyzing-the-innovation-jam">IBM Research</a></li></ul></dd>
+<dt>実物の画面</dt><dd><small>未確認（ノートに記載なし）。</small></dd>
+</dl></details>
+</article></div>
+</div><div class="grp" id="os-wg">
+<div class="ghead">
+<figure><svg viewBox="0 0 320 200" role="img" aria-label="業務のゲーム化のイメージ：画面の文言のミスに印を付けてポイントを得て、右にチームの順位表がある">
+
+<defs><linearGradient id="woswg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--wall2)"/></linearGradient></defs>
+<rect width="320" height="200" fill="url(#woswg)"/><rect y="200" width="320" height="0" fill="var(--floor)"/>
+<rect y="200" width="320" height="3" fill="var(--floor2)"/>
+<rect x="22" y="22" width="194" height="140" rx="7" fill="#000" opacity=".14" transform="translate(4 5)"/>
+<rect x="22" y="22" width="194" height="140" rx="7" fill="var(--paper)"/>
+<rect x="22" y="22" width="194" height="22" rx="7" fill="var(--ink2)"/><rect x="22" y="36" width="194" height="8" fill="var(--ink2)"/>
+<circle cx="200" cy="33" r="4" fill="var(--o)"/><circle cx="188" cy="33" r="4" fill="var(--line)"/>
+<rect x="36" y="58" width="130" height="6" rx="3" fill="var(--line)"/>
+<rect x="36" y="74" width="112" height="6" rx="3" fill="var(--line)"/>
+<rect x="34" y="88" width="104" height="14" rx="3" fill="var(--ol)"/><rect x="38" y="92" width="96" height="6" rx="3" fill="var(--od)"/>
+<path d="M38 104 q4 4 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0" stroke="var(--o)" stroke-width="1.8" fill="none"/>
+<rect x="36" y="112" width="120" height="6" rx="3" fill="var(--line)" opacity=".6"/>
+<rect x="104" y="132" width="48" height="20" rx="4" fill="var(--b)"/><text x="128" y="146" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+<rect x="158" y="132" width="48" height="20" rx="4" fill="var(--wall2)"/><text x="182" y="146" font-size="11" font-weight="700" fill="var(--ink)" text-anchor="middle">取消</text>
+<g transform="translate(152 96)"><circle r="11" fill="var(--o)"/><text x="0" y="5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">!</text></g>
+<path d="M166 110 L166 132 L172 126 L177 136 L181 134 L176 124 L184 124 Z" fill="var(--ink2)" stroke="var(--paper)" stroke-width="1.5"/>
+<g transform="translate(166 70)"><rect x="-4" y="-14" width="42" height="20" rx="10" fill="var(--b)"/><text x="17" y="1" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">+10</text></g>
+<rect x="226" y="22" width="82" height="140" rx="7" fill="#000" opacity=".14" transform="translate(4 5)"/>
+<rect x="226" y="22" width="82" height="140" rx="7" fill="var(--paper)"/>
+<rect x="234" y="36" width="66" height="22" rx="4" fill="var(--y)"/><text x="244" y="52" font-size="11" font-weight="700" fill="var(--ink)" text-anchor="middle">A</text><rect x="254" y="44" width="38.4" height="6" rx="3" fill="var(--ink2)" opacity=".5"/><rect x="234" y="66" width="66" height="22" rx="4" fill="var(--wall2)"/><text x="244" y="82" font-size="11" font-weight="700" fill="var(--ink)" text-anchor="middle">B</text><rect x="254" y="74" width="31.2" height="6" rx="3" fill="var(--ink2)" opacity=".5"/><rect x="234" y="96" width="66" height="22" rx="4" fill="var(--wall2)"/><text x="244" y="112" font-size="11" font-weight="700" fill="var(--ink)" text-anchor="middle">C</text><rect x="254" y="104" width="24" height="6" rx="3" fill="var(--ink2)" opacity=".5"/><rect x="234" y="126" width="66" height="22" rx="4" fill="var(--wall2)"/><text x="244" y="142" font-size="11" font-weight="700" fill="var(--ink)" text-anchor="middle">D</text><rect x="254" y="134" width="16.8" height="6" rx="3" fill="var(--ink2)" opacity=".5"/>
+</svg><figcaption>イメージ（実際の画面ではありません）</figcaption></figure>
+<div><h3>業務のゲーム化<span class="n">1件</span></h3><p>本来の仕事（ここでは画面の点検）にポイントを付けて、社員に手伝ってもらう形です。</p></div>
+</div>
+<div class="cards"><article class="card" id="os1">
+<p class="kind">業務のゲーム化</p>
+<h4>Microsoft</h4>
+<p class="geo">米国・ソフトウェア</p>
+<p class="tool">Language Quality Game（「Productivity Games」と呼ばれる取り組みの一つ）</p>
+<ul class="res"><li><span class="chip c-S">二次情報・要注意</span><span>「何千人もの社員が50万画面以上をレビューした」。</span><small>講演を第三者が要約したもの。よく引用される「参加者4,500人」は見つからなかった。</small></li></ul>
+<details><summary>目的・仕組み・時期・出典</summary>
+<dl>
+<dt>目的</dt><dd>各国語版 Windows の画面にある翻訳ミスを、社員に見つけてもらう。</dd>
+<dt>仕組み</dt><dd><span class="tags"><span>ポイント</span><span>問題を報告し、モデレーターが妥当か判定</span></span><small>クラウドソーシング（社員の手を広く借りるやり方）は Windows Vista から Windows 7 の開発で使われた。</small></dd>
+<dt>時期</dt><dd>Windows 7 の開発期（2008〜2009年ごろと推定）</dd>
+<dt>出典</dt><dd><ul class="src"><li><a href="https://learn.microsoft.com/en-us/archive/technet-wiki/9299.language-quality-game">Microsoft TechNet Wiki（抜粋のみ。本文は取得できず）</a></li><li><a href="https://rosetta.to/u/googletechtalks/gtac-2009-score-one-for-quality">GTAC 2009 講演の要約</a></li></ul></dd>
+<dt>実物の画面</dt><dd><ul class="src"><li><a href="https://learn.microsoft.com/en-us/archive/technet-wiki/9299.language-quality-game">TechNet Wiki（アーカイブ）</a></li></ul><small>画面や写真が載っているかは未確認です。</small></dd>
+</dl></details>
+</article></div>
+</div>
+<h3>参考（件数には入れていない事例）</h3>
+<ul class="ref"><li>Google の出張費：予算より安く出張した社員に節約分の一部を還元する仕組みとされます。ゲーム化としての一次情報が弱いので、事例から外しました。2020年には余った予算を寄付に回すことが禁止されました。<small><a href="https://www.inc.com/rebecca-borison/how-companies-can-convince-their-employees-to-save-money-on-business-travel.html">Inc.（二次）</a>／<a href="https://www.businesstravelnews.com/Business-Travel-Agencies/Google-Tries-Traveler-Friendly-Price-Cap-Policy">Business Travel News</a>／<a href="https://www.cnbc.com/2020/05/06/google-tells-employees-not-to-expense-food-perks-in-work-from-home.html">CNBC 2020</a></small></li></ul>
+</div>
+</section>
+
+<section class="band plane" id="caution">
+<div class="in">
+<h2>注意点と失敗の教訓</h2>
+<p class="punch">ポイントや順位表を足すだけでは、うまくいきません。<span class="eo">強制と、上位だけが目立つ順位表</span>は、逆にやる気を下げることがあります。</p>
+<div class="cols">
+<div class="box"><h3>8割は目標に届かないという予測</h3>
+<p>Gartner は2012年11月、「2014年までに、今あるゲーム化アプリの80%が、設計の悪さで目標を達成できない」と予測しました。同社の Brian Burke はポイント・バッジ・順位表だけに頼ることと、ゲームを設計できる人材の不足を原因に挙げています。</p>
+<p class="sub">Gartner の原文は確認できず、転載で確かめました。Bunchball の Rajat Paharia は、80%の根拠に疑問を示しています。<br><a href="https://www.pressebox.com/pressrelease/gartner-uk-ltd/Gartner-Says-by-2014-80-Per-Cent-of-Current-Gamified-Applications-Will-Fail-to-Meet-Business-Objectives-Primarily-Due-to-Poor-Design/boxid/558539">PresseBox（転載）</a>／<a href="https://techcrunch.com/2012/11/27/badges-beware-80-of-gamification-apps-will-end-up-being-losers-says-gartner">TechCrunch 2012-11-27</a>／<a href="https://www.computerweekly.com/news/2240172987/Poor-design-hampers-gamification-in-the-enterprise-says-Gartner">Computer Weekly</a>／<a href="https://www.socialmediatoday.com/content/gamification-actually-shows-no-signs-slowing-down">Social Media Today</a></p></div>
+<div class="box"><h3>強制すると逆効果</h3>
+<p>2021年の Journal of Business Research の研究は、ゲーム化がエンゲージメント（仕事への愛着）と満足度を下げ、社員を離れさせることがあると報告しました。参加をやめられる場合は、悪い影響がずっと小さくなります。</p>
+<p>仕事と関係の薄い競争への参加を求められたり、報酬が小さいと感じたりすると、社員は苛立ちや不安を感じます。</p>
+<p class="sub">研究は SHRM の記事で紹介されたもので、論文そのものは未確認です。<br><a href="https://shrm.org/topics-tools/news/technology/careful-gamification-work-can-go-wrong">SHRM</a>／<a href="https://www.itpro.com/uk/business-strategy/careers-training/367554/how-to-stop-gamification-from-becoming-a-horror-story">ITPro</a></p></div>
+<div class="box"><h3>順位表の弊害</h3>
+<p>社員1万人のうち上位10人しか載らない順位表では、平均的な社員が載る見込みはほぼありません。これはやる気を下げる、という指摘があります。</p>
+<p>北欧の研究ではゲーム化で同僚どうしの競争と嫉妬が増えました。ただし、指標が公平で正確だと受け止められていると、その影響は弱まります。</p>
+<p class="sub">前半は GamEffective の CEO の意見で、実験の結果ではありません。国内でも、週ごとの順位表やバッジは競争が行き過ぎないよう配慮が要る、という記事があります。<br><a href="https://shrm.org/topics-tools/news/technology/careful-gamification-work-can-go-wrong">SHRM</a>／<a href="https://jyx.jyu.fi/bitstreams/eca824f1-c9a6-464e-89e3-c2d244dd19c5/download">ユヴァスキュラ大学 JYX</a>／<a href="https://www.kotora.jp/c/68293/">kotora.jp</a></p></div>
+<div class="box"><h3>難しさと飽き</h3>
+<p>研修のクイズは、難しすぎると反応が下がり、簡単すぎると楽しくなくなります（海外ベンダーの記事）。</p>
+<p>ピアボーナスが形だけになることや、長く続けて飽きられることについて、社名つきの報告は今回見つかりませんでした。</p>
+<p class="sub"><a href="https://quizgenerator.net/en/?p=24945">quizgenerator.net</a></p></div>
+<div class="box"><h3>効果をゲームだけに帰せない</h3>
+<p>Walmart の事故の減少はクイズで学ぶこと自体の効果と区別されていません。IBM の Jam は参加者こそ多かったものの、ほかの人の案を発展させる投稿は少なかったとされます。</p>
+<p>カーネギーメロン大学の Tae Wan Kim は、成果が上がっていても、職場のゲーム化は社員が自分で善し悪しを判断する力を損なうと論じています。</p>
+<p class="sub"><a href="https://talkbusiness.net/2014/03/gaming-software-helps-walmart-logistics-improve-safety-education-culture/">Talk Business</a>／<a href="https://sloanreview.mit.edu/?p=3052">MIT Sloan</a>／<a href="https://www.cmu.edu/tepper/news/stories/workplace-gamification-erodes-moral-agency">CMU Tepper</a></p></div>
+<div class="box"><h3>準備の手間と不安</h3>
+<p>国内で具体的な課題を公表していたのは PwC だけでした。メタバースの社内イベントについて、「セットアップ」「VR酔い」「個人情報への不安」の3つを挙げています。</p>
+<p class="sub"><a href="https://www.pwc.com/jp/ja/knowledge/thoughtleadership/2022/assets/pdf/metaverse-event.pdf">PwC 資料PDF</a></p></div>
+</div>
+<p style="margin-top:28px">うまくいった海外事例（Trailhead・Cisco・Walmart）には共通点があります。どれも実際の仕事のスキルや資格につながっていて、ポイントは進み具合を見せる道具にとどまっています（調査メモの見立てです）。</p>
+</div>
+</section>
+
+<section class="band" id="sopha">
+<div class="in">
+<h2>SOPHAに取り入れるなら</h2>
+<p class="punch">ここは事例と研究からの<span class="eb">推論</span>です。SOPHA の社内イベント・ポイント・名刺交換・アンケートに当てはめると、次の4点になります。</p>
+<ol class="tips">
+<li>社内イベントは拠点をまたぐチーム戦にします。凸版や西松建設は拠点どうしをつなぐ大会を開いています。</li>
+<li>ポイントは感謝のメッセージと一緒に贈る形にします。上位だけを並べる順位表は避け、自分やチームの進み具合を見せます。</li>
+<li>名刺交換やイベントへの参加は、任意にして、やめたい人がやめられるようにします。強制すると悪影響が大きくなるという研究があるためです。</li>
+<li>アンケートでは満足度だけでなく、始める前と後の変化も測ります。今の事例の多くは参加率と満足度しか示せていません。</li>
+</ol>
+</div>
+</section>
+
+<section class="band plane" id="limits">
+<div class="in">
+<h2>調べ方の限界</h2>
+<p class="punch">このページの事実の多くは、<span class="eo">検索結果の抜粋</span>から書いています。報告や引用に使う前に、原文を開いて確かめてください。</p>
+<ul class="keys">
+<li>国内の調査では、ページ本文の取得がすべてのサイトで止められました。記事の日付、細かな数値、写真の有無は直接確かめていません。</li>
+<li>海外の調査も、本文まで読めたページは少数です。Microsoft のサイトは取得できず、Gartner の原文も確認できていません。</li>
+<li>「実物の画面」の欄のページに画像が載っているかは、どれも確かめていません。種類ごとの絵は記事の説明をもとに描いたイメージです。</li>
+<li>営業のゲーム化、自社で作ったゲーム、クイズ学習アプリについて、社名つきの国内事例は見つかりませんでした。東南アジア・中国・韓国の事例も見つかっていません。</li>
+<li>事例の選び方は検索で見つかった順に左右されています。全体の傾向を代表しているとは限りません。</li>
+</ul>
+</div>
+</section>
+
+<footer class="band">
+<div class="in">
+<p>材料：社内の調査メモ「国内事例」「海外事例」（2026年12月16日時点）。種類ごとの絵とすごろく盤の絵はこのページのために描いたもので、実在の製品画面やキャラクターではありません。</p>
+</div>
+</footer>
+
+</body>
+</html>
